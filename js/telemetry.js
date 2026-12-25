@@ -17,7 +17,7 @@
 const TELEMETRY = {
   goat: 'trungnguyen',
   form: 'https://docs.google.com/forms/d/e/1FAIpQLSeNVo7Op7Cbr2XXsBhbIxWpKdqiGBDleqiAJscwkWk0jnIR6w/viewform?usp=pp_url&entry.613193589=INFO',
-  issues: 'https://github.com/pjnjohn/LearnChildren/issues/new'
+  issues: 'https://github.com/pjnjohn/be-hoc-vui/issues/new'
 };
 
 const Tele = {
