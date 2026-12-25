@@ -57,6 +57,7 @@ function renderHome(){
   $('#homeTitle').textContent = tr('🌈 Bé Học Vui','🌈 Happy Learning');
   $('#langBtn').textContent = LANG==='en' ? 'EN' : 'VI';
   $('#bgmBtn').textContent = settings.bgm ? '🎵' : '🔇';
+  { const b=$('#a2hsBtn'), s=tr('Cài ứng dụng','Install app'); b.querySelector('span').textContent=s; b.setAttribute('aria-label', s); b.title=s; }
   const box=$('#tiles'); if(typeof HomeRoom==='object') HomeRoom.free(); box.innerHTML='';
   $('#levelBtn').textContent = levelShort();
   renderKidBtn();
@@ -249,7 +250,10 @@ const A2HS = {
     const t0=store.get('a2hsSeen', 0)||0; if(!t0){ store.set('a2hsSeen', Date.now()); return true; }
     return Date.now()-t0 < 3*864e5;
   },
-  sync(){ const b=document.getElementById('a2hsBtn'); if(b) b.hidden=this.standalone(); },
+  /* bản 394: nút "📲 Cài ứng dụng" trên thanh màn chính chỉ hiện khi trình duyệt cho cài một chạm (Chrome, Edge, Android) và app chưa được cài.
+     iPad / iPhone không có sự kiện này: vẫn dùng dòng nhắc HomeA2 và mục trong trang bố mẹ */
+  sync(){ const b=document.getElementById('a2hsBtn'); if(!b) return; const h=this.standalone() || !this.evt; if(b.hidden===h) return; b.hidden=h;
+    if(typeof Season==='object' && !$('#home').hidden) Season.top(); },   // nút hiện / ẩn thì dây trang trí theo mùa treo lại cho khỏi đè
   async install(){ const e=this.evt; if(!e) return false; this.evt=null;
     try{ await e.prompt(); const r=await e.userChoice; return r && r.outcome==='accepted'; }catch(_){ return false; } finally{ this.sync(); } },
   steps(){
@@ -368,7 +372,7 @@ $('#langBtn').onclick=toggleLang;
 function toggleMusic(){ settings.bgm=!settings.bgm; saveSettings(); unlockAudio(); if(settings.bgm) Music.start(); else Music.sync(); renderHome(); }
 $('#bgmBtn').onclick=toggleMusic;
 $('#parentBtn').onclick=()=>{ sfx.tap(); parentGate(()=>openParent()); };   // bản 156: hỏi phép cộng rồi vào thẳng trang bố mẹ (bỏ bảng trung gian)
-$('#a2hsBtn').onclick=()=>A2HS.help(); A2HS.sync();
+$('#a2hsBtn').onclick=()=>{ sfx.tap(); A2HS.install(); }; A2HS.sync();   // bản 394: bấm là mở hộp cài của trình duyệt
 $('#levelBtn').onclick=()=>{ sfx.tap(); parentGate(()=>pickLevel()); };   // V0a: đổi lớp là việc của bố mẹ
 function pickLevel(){
   sfx.tap();

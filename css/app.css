@@ -1349,6 +1349,9 @@ img.ph{width:1.15em;height:1.15em;object-fit:cover;border-radius:18%;vertical-al
 #home .bar .hb-x{display:none!important}
 /* bản 156: thanh trên màn chính có lại nút nhạc và đổi bé (bấm thẳng); ngôn ngữ, lớp, 📲 nằm trong trang bố mẹ */
 #home .bar{gap:8px}
+/* bản 394: nút cài ứng dụng (chỉ hiện khi trình duyệt cho cài một chạm); màn hẹp chỉ còn biểu tượng */
+#home .bar .installbtn{flex:none;min-height:44px;white-space:nowrap;background:#43a047;color:#fff;box-shadow:0 4px 0 #2e7d32}
+@media (max-width:700px){ #home .bar .installbtn{padding:8px 12px} #home .bar .installbtn span{display:none} }
 #home .bar #kidBtn{max-width:min(34vw,200px);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;min-height:44px}
 @media (max-width:520px){ #home .bar #homeTitle{font-size:clamp(15px,4.6vw,20px);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0} }
 @media (max-width:420px){ #home .bar #homeTitle{display:none} #home .bar .starbox{margin-left:auto} }
