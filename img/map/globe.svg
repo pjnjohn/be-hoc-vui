@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 320">
+  <ellipse cx="200" cy="300" rx="170" ry="15" fill="#000" opacity=".08"/>
+  <rect x="186" y="230" width="28" height="62" rx="8" fill="#b08a68"/>
+  <rect x="140" y="280" width="120" height="18" rx="9" fill="#9a7656"/>
+  <circle cx="200" cy="130" r="104" fill="#8fc9f0"/>
+  <g fill="#9fd48a">
+    <path d="M128 70 Q160 52 190 66 Q200 88 178 98 Q170 120 146 116 Q120 104 128 70Z"/>
+    <path d="M212 58 Q250 50 278 78 Q290 104 268 112 Q246 108 236 124 Q214 118 220 96 Q204 78 212 58Z"/>
+    <path d="M150 150 Q176 140 192 160 Q198 196 176 214 Q156 200 158 180 Q140 168 150 150Z"/>
+    <path d="M238 156 Q270 146 284 172 Q276 198 252 196 Q236 182 238 156Z"/>
+  </g>
+  <circle cx="200" cy="130" r="104" fill="none" stroke="#5c8fc6" stroke-width="6"/>
+  <path d="M96 130 H304 M200 26 Q150 130 200 234 M200 26 Q250 130 200 234" stroke="#fff" stroke-width="3" opacity=".55" fill="none"/>
+  <g transform="translate(270 196)">
+    <rect x="0" y="0" width="98" height="52" rx="16" fill="#fff8e8" stroke="#7b8fd6" stroke-width="5"/>
+    <text x="49" y="36" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#5b6bc0">ABC</text>
+  </g>
+  <g transform="translate(40 34)">
+    <path d="M0 26 Q0 0 30 0 H70 Q96 0 96 24 Q96 48 70 48 H40 L22 64 L26 48 Q0 48 0 26Z" fill="#ffe7a8" stroke="#e0b65a" stroke-width="4"/>
+    <text x="48" y="33" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#a06a1a">Hi!</text>
+  </g>
+</svg>

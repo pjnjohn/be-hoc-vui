@@ -1,0 +1,68 @@
+{
+ "id": "g8123",
+ "vi": "Đếm các con vật",
+ "en": "Counting Animals",
+ "seed": 1,
+ "ic": "🐘",
+ "pack": 1,
+ "cover": "8123-0.webp",
+ "pages": [
+  {
+   "vi": "Một con voi đang đi uống nước.",
+   "en": "One elephant is going to drink water.",
+   "img": "8123-1.webp"
+  },
+  {
+   "vi": "Hai con hươu cao cổ đang đi uống nước.",
+   "en": "Two giraffes are going to drink water.",
+   "img": "8123-2.webp"
+  },
+  {
+   "vi": "Ba con trâu và bốn con chim cũng đang đi uống nước.",
+   "en": "Three buffaloes and four birds are also going to drink water.",
+   "img": "8123-3.webp"
+  },
+  {
+   "vi": "Năm con linh dương và sáu con lợn rừng đang đi ra chỗ có nước.",
+   "en": "Five antelopes and six warthogs are walking to the water.",
+   "img": "8123-4.webp"
+  },
+  {
+   "vi": "Bảy con ngựa vằn đang chạy đi uống nước.",
+   "en": "Seven zebras are running to the water.",
+   "img": "8123-5.webp"
+  },
+  {
+   "vi": "Tám con ếch và chín con cá đang bơi trong nước.",
+   "en": "Eight frogs and nine fish are swimming in the water.",
+   "img": "8123-6.webp"
+  },
+  {
+   "vi": "Một con sư tử gầm lên, vì nó cũng muốn uống nước. Ai sợ sư tử nào?",
+   "en": "One lion roars. He also wants to drink. Who is afraid of the lion?",
+   "img": "8123-7.webp"
+  },
+  {
+   "vi": "Một con voi đang uống nước cùng con sư tử.",
+   "en": "One elephant is drinking water with the lion.",
+   "img": "8123-8.webp"
+  }
+ ],
+ "credit": {
+  "title": "Đếm các con vật",
+  "titleEn": "Counting Animals",
+  "author": "Clare Verbeek, Thembani Dladla, Zanele Buthelezi",
+  "artist": "Rob Owen",
+  "trans": "",
+  "by": "",
+  "enTrans": "",
+  "pub": "",
+  "via": "",
+  "year": "",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/dem-cac-con-vat/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa ba câu cho rõ, bỏ đoạn tiếng Anh ở cuối",
+  "suaEn": "pictures resized, blank pages removed; three Vietnamese sentences reworded"
+ }
+}

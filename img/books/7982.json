@@ -1,0 +1,113 @@
+{
+ "id": "g7982",
+ "vi": "Còn nhỏ hay đã lớn?",
+ "en": "Young or Old?",
+ "seed": 3,
+ "ic": "🤔",
+ "pack": 2,
+ "cover": "7982-0.webp",
+ "pages": [
+  {
+   "vi": "“Em đi xe đạp của chị được không?”, tôi hỏi chị Didi.",
+   "en": "“May I ride your bicycle?” I asked Didi.",
+   "img": "7982-1.webp"
+  },
+  {
+   "vi": "Chị Didi nói: “Không! Em còn quá nhỏ để đi xe đạp.”",
+   "en": "“No,” Didi said. “You’re too young to ride a bike.”",
+   "img": "7982-2.webp"
+  },
+  {
+   "vi": "“Chị Didi ơi, chị bơm nước cho em được không?”, tôi hỏi.",
+   "en": "“Didi, can you start the water pump for me?” I asked.",
+   "img": "7982-3.webp"
+  },
+  {
+   "vi": "Chị Didi trả lời: “Không! Em đã đủ lớn để tự làm điều đó.”",
+   "en": "“No,” Didi replied. “You’re old enough to do it yourself.”",
+   "img": "7982-4.webp"
+  },
+  {
+   "vi": "“Mẹ ơi, con giúp mẹ thái rau được không?”, tôi hỏi.",
+   "en": "“Ma, may I help you cut the vegetables?” I asked.",
+   "img": "7982-5.webp"
+  },
+  {
+   "vi": "Mẹ nói: “Không! Con còn quá nhỏ để dùng dao.”",
+   "en": "“No,” Ma said. “You’re too young to use a knife.”",
+   "img": "7982-6.webp"
+  },
+  {
+   "vi": "“Mẹ ơi, mẹ xúc cơm cho con ăn được không?”, tôi hỏi.",
+   "en": "“Ma, can you please feed me my lunch?” I asked.",
+   "img": "7982-7.webp"
+  },
+  {
+   "vi": "“Không!”, mẹ nói. “Con đã đủ lớn để tự ăn rồi.”",
+   "en": "“No,” Ma said. “You’re old enough to feed yourself.”",
+   "img": "7982-8.webp"
+  },
+  {
+   "vi": "“Con giúp bố sơn tường được không?”, tôi hỏi.",
+   "en": "“May I help paint the wall?” I asked.",
+   "img": "7982-9.webp"
+  },
+  {
+   "vi": "“Không!”, bố nói. “Con còn quá nhỏ để làm việc này.”",
+   "en": "“No,” Pa said. “You’re too young for this.”",
+   "img": "7982-10.webp"
+  },
+  {
+   "vi": "“Mẹ giúp con đi giày được không?”, tôi hỏi mẹ.",
+   "en": "“Can you please help me put my shoes on?” I asked Ma.",
+   "img": "7982-11.webp"
+  },
+  {
+   "vi": "“Không!”, mẹ nói. “Con đã đủ lớn để tự đi giày rồi.”",
+   "en": "“No,” Ma said. “You’re old enough to put your shoes on yourself.”",
+   "img": "7982-12.webp"
+  },
+  {
+   "vi": "Tôi thấy phân vân. Tôi tự hỏi: “Mình đã lớn hay còn nhỏ?”",
+   "en": "I was confused. I thought to myself, “Am I too old, or too young?”",
+   "img": "7982-13.webp"
+  },
+  {
+   "vi": "Một ngày nọ, tôi tìm thấy bông tai của mẹ dưới gầm giường.",
+   "en": "One day, I found Ma's earring under the bed.",
+   "img": "7982-14.webp"
+  },
+  {
+   "vi": "“Mẹ đã tìm chiếc bông tai này lâu lắm rồi!”, mẹ nói.",
+   "en": "“I’ve been looking for this for ages!” Ma said.",
+   "img": "7982-15.webp"
+  },
+  {
+   "vi": "Mọi người reo lên: “Con thật sự đã lớn rồi!”",
+   "en": "Everyone celebrated. “You're so grown-up!” they said.",
+   "img": "7982-16.webp"
+  },
+  {
+   "vi": "Nhưng tôi vẫn còn phân vân. Tôi đã lớn hay vẫn còn nhỏ?",
+   "en": "But I'm still confused. Am I too old or too young?",
+   "img": "7982-17.webp"
+  }
+ ],
+ "credit": {
+  "title": "Còn nhỏ hay đã lớn?",
+  "titleEn": "Young or Old?",
+  "author": "Mukesh Malviya",
+  "artist": "Shailja Jain Chougule",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Shannon David",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2015",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/con-nho-hay-da-lon/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; viết lời thoại gọn hơn, đưa vào ngoặc kép",
+  "suaEn": "pictures resized, blank pages removed; punctuation fixed"
+ }
+}

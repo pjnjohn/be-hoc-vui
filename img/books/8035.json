@@ -1,0 +1,83 @@
+{
+ "id": "g8035",
+ "vi": "Khỉ con và cá",
+ "en": "A Little Monkey and a Fish",
+ "seed": 2,
+ "ic": "🐒",
+ "pack": 1,
+ "cover": "8035-0.webp",
+ "pages": [
+  {
+   "vi": "Vào một buổi sáng, khi khỉ mẹ đi hái quả, khỉ con cùng mẹ trèo lên cây để chơi đùa.",
+   "en": "One morning, a little baby monkey was playing in a tree while his mother picked fruit.",
+   "img": "8035-1.webp"
+  },
+  {
+   "vi": "Khỉ con đang hái lá trên những cành cây.",
+   "en": "The little baby monkey was picking leaves.",
+   "img": "8035-2.webp"
+  },
+  {
+   "vi": "Khỉ con thấy vui lắm!",
+   "en": "He was happy.",
+   "img": "8035-3.webp"
+  },
+  {
+   "vi": "Chú hái hết lá ở cành này, rồi chú chuyền sang cành khác.",
+   "en": "He picked all the leaves off one branch, then he jumped to another branch.",
+   "img": "8035-4.webp"
+  },
+  {
+   "vi": "Rắc! Rắc! Cành cây bị gãy!",
+   "en": "Crack! The branch broke!",
+   "img": "8035-5.webp"
+  },
+  {
+   "vi": "Thấy khỉ con ngã xuống, một con cá lớn nhảy vọt lên khỏi mặt nước.",
+   "en": "As the little monkey fell, a big fish jumped out of the water.",
+   "img": "8035-6.webp"
+  },
+  {
+   "vi": "Nhưng đúng lúc đó, một bàn tay chắc khoẻ đã nắm lấy và cứu chú thoát nạn.",
+   "en": "But a strong hand reached out just in time and saved the little monkey.",
+   "img": "8035-7.webp"
+  },
+  {
+   "vi": "Buổi sáng hôm sau, khỉ con lại đi hái lá.",
+   "en": "The next morning the little monkey went back to picking leaves.",
+   "img": "8035-8.webp"
+  },
+  {
+   "vi": "Chú khỉ tinh nghịch ném vài chiếc lá xuống nước. Sau đó, đột nhiên…",
+   "en": "The little monkey threw some more leaves into the water. Then, all of a sudden…",
+   "img": "8035-9.webp"
+  },
+  {
+   "vi": "Hoan hô! Khỉ con thông minh quá!",
+   "en": "Aha! Smart little monkey!",
+   "img": "8035-10.webp"
+  },
+  {
+   "vi": "Khỉ con đã học được cách đu dây để giữ an toàn khi ở trên cây.",
+   "en": "He learned how to keep himself safe in the tree.",
+   "img": "8035-11.webp"
+  }
+ ],
+ "credit": {
+  "title": "Khỉ con và cá",
+  "titleEn": "A Little Monkey and a Fish",
+  "author": "Nguon Sakal",
+  "artist": "Seng Visal",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Shannon David",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2012",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/khi-con-va-ca/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa dấu câu và hai chỗ dùng từ",
+  "suaEn": "pictures resized, blank pages removed; punctuation and spelling of a sound word"
+ }
+}

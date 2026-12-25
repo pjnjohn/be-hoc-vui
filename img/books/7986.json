@@ -1,0 +1,78 @@
+{
+ "id": "g7986",
+ "vi": "Cún con và âm thanh lạ",
+ "en": "Puppy Hears a Noise",
+ "seed": 4,
+ "ic": "🐶",
+ "pack": 2,
+ "cover": "7986-0.webp",
+ "pages": [
+  {
+   "vi": "Cún con đang ngủ thì bỗng nhiên bị đánh thức. Ríc… ríc… ríc… Rít… rít… rít…",
+   "en": "Puppy was sleeping. Now he's awake! Chirp, chirp, chirp! Screech, screech, screech!",
+   "img": "7986-1.webp"
+  },
+  {
+   "vi": "Cún con tự hỏi: “Âm thanh đó từ đâu ra nhỉ?”",
+   "en": "“Where is that sound coming from?” asks Puppy.",
+   "img": "7986-2.webp"
+  },
+  {
+   "vi": "“Voi con ơi, voi con ơi! Cậu hét to quá!”, cún con nói. “Không phải tớ, tớ đâu có hét!”, voi con đáp lại.",
+   "en": "“Baby Elephant, Baby Elephant, you're screeching so loud!” says Puppy. “It’s not me. I don’t screech,” answers Baby Elephant.",
+   "img": "7986-3.webp"
+  },
+  {
+   "vi": "“Nhím con ơi, nhím con ơi! Cậu hét to quá!”, cún con nói. “Không phải tớ đâu, tớ không thể hét!”, nhím con đáp lại.",
+   "en": "“Porcupine, Porcupine, you're screeching so loud!” says Puppy. “It’s not me. I can’t screech,” answers Porcupine.",
+   "img": "7986-4.webp"
+  },
+  {
+   "vi": "“Gõ kiến ơi, gõ kiến ơi! Cậu hét to quá!”, cún con nói. “Không phải tớ đâu, tớ không thể hét!”, gõ kiến đáp lại.",
+   "en": "“Woodpecker, Woodpecker, you're screeching so loud!” says Puppy. “It’s not me. I can’t screech,” answers Woodpecker.",
+   "img": "7986-5.webp"
+  },
+  {
+   "vi": "“Chim hồng hoàng ơi, chim hồng hoàng ơi! Các cậu hét to quá!”, cún con nói. “Không phải chúng tớ đâu, chúng tớ không thể hét!”, những con chim hồng hoàng trả lời.",
+   "en": "“Hornbills, Hornbills, you're screeching so loud!” “It’s not us. We can’t screech,” answer the Hornbills.",
+   "img": "7986-6.webp"
+  },
+  {
+   "vi": "“Chim ruồi ơi, chim ruồi ơi! Các cậu hét to quá!”, cún con nói. “Không phải chúng tớ đâu, chúng tớ không thể hét!”, những con chim ruồi đáp lại.",
+   "en": "“Hummingbirds, hummingbirds, you're screeching so loud!” “It’s not us. We can’t screech,” answer the Hummingbirds.",
+   "img": "7986-7.webp"
+  },
+  {
+   "vi": "“Khỉ con ơi, khỉ con ơi! Các cậu hét to quá!”, cún con nói. “Không phải chúng tớ đâu. Hãy đi tìm xem đó là ai nào!”, những con khỉ con trả lời.",
+   "en": "“Baby Monkeys, Baby Monkeys, you're screeching so loud!” says Puppy. “It’s not us. Who is it? Let’s find out!” answer the Baby Monkeys.",
+   "img": "7986-8.webp"
+  },
+  {
+   "vi": "“Đó là chúng tớ! Chúng tớ là dế mèn. Ban đêm, chúng tớ cọ đôi cánh vào nhau để tạo ra tiếng kêu ríc rít”, đàn dế mèn lên tiếng.",
+   "en": "“We are Crickets, we are Crickets, we chirp-screech! We rub our wings together to make the chirp-screech noise at night.”",
+   "img": "7986-9.webp"
+  },
+  {
+   "vi": "Ồ! Thì ra âm thanh đó là của dế mèn!",
+   "en": "Oh! It's the crickets!",
+   "img": "7986-10.webp"
+  }
+ ],
+ "credit": {
+  "title": "Cún con và âm thanh lạ",
+  "titleEn": "Puppy Hears a Noise",
+  "author": "Chandana Bandara Samarakoon",
+  "artist": "Isuri Dayaratne",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Alisha Berger",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2013",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/cun-con-va-am-thanh-la/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa lỗi gõ, đưa lời thoại vào ngoặc kép",
+  "suaEn": "pictures resized, blank pages removed; sound words shortened"
+ }
+}

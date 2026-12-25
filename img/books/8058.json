@@ -1,0 +1,83 @@
+{
+ "id": "g8058",
+ "vi": "Mười bạn",
+ "en": "My Ten Friends",
+ "seed": 3,
+ "ic": "🧼",
+ "pack": 2,
+ "cover": "8058-0.webp",
+ "pages": [
+  {
+   "vi": "Tôi có mười bạn đồng hành giúp tôi sẵn sàng cho ngày mới. Đầu tiên là bạn bàn chải đánh răng. Bạn tới để chải răng, giúp răng tôi trắng tinh.",
+   "en": "I have ten friends that help me get ready in the morning. First, my friend, Toothbrush, comes to brush my teeth and keep them white.",
+   "img": "8058-1.webp"
+  },
+  {
+   "vi": "Sau đó đến bạn kéo. Bạn giúp người lớn cắt tóc cho tôi mỗi khi tóc mọc quá dài.",
+   "en": "Then comes my friend, Scissors, to help a grown-up cut my hair when it gets too long.",
+   "img": "8058-2.webp"
+  },
+  {
+   "vi": "Rồi bạn xà phòng đến giúp tôi tắm và giữ cơ thể sạch sẽ.",
+   "en": "Then my friend, Soap, comes to help me take a bath and keep me clean.",
+   "img": "8058-3.webp"
+  },
+  {
+   "vi": "Còn đây là bạn khăn tắm. Bạn giúp tôi lau khô người sau khi tắm.",
+   "en": "Then my friend, Towel, comes to pat me dry.",
+   "img": "8058-4.webp"
+  },
+  {
+   "vi": "Đây là bạn quần áo. Bạn giúp tôi che chở và giữ ấm cơ thể.",
+   "en": "Then comes my friend, Clothes, to cover my body and keep me warm.",
+   "img": "8058-5.webp"
+  },
+  {
+   "vi": "Rồi tới bạn lược. Bạn giúp tôi chải tóc thật gọn gàng.",
+   "en": "Then my friend, Comb, comes to keep my hair in place and look nice.",
+   "img": "8058-6.webp"
+  },
+  {
+   "vi": "Sau đó là bạn mũ. Bạn giữ đầu tôi ấm áp khi trời trở lạnh.",
+   "en": "Then comes my friend, Hat, to keep my head warm when it's cold outside.",
+   "img": "8058-7.webp"
+  },
+  {
+   "vi": "Đây là bạn tăm bông. Bạn chỉ lau nhẹ vành tai ở bên ngoài thôi.",
+   "en": "Then comes my friend, Ear-bud, to gently wipe the outside of my ears only.",
+   "img": "8058-8.webp"
+  },
+  {
+   "vi": "Đây là bạn bấm móng tay. Bạn giúp móng tay tôi ngắn và gọn xinh.",
+   "en": "Then my friend, Nail Cutter, comes to keep my fingernails nice and short.",
+   "img": "8058-9.webp"
+  },
+  {
+   "vi": "Và cuối cùng là bạn giày. Bạn giữ đôi chân tôi an toàn và ấm áp.",
+   "en": "Finally, my friend, Shoes, come to keep my feet safe and warm.",
+   "img": "8058-10.webp"
+  },
+  {
+   "vi": "Cả mười bạn luôn sẵn sàng bên tôi khi tôi cần. Tôi yêu các bạn nhiều lắm!",
+   "en": "My ten friends are always there for me when I need them. I love them very much.",
+   "img": "8058-11.webp"
+  }
+ ],
+ "credit": {
+  "title": "Mười bạn",
+  "titleEn": "My Ten Friends",
+  "author": "Suman Raj Tamrakar",
+  "artist": "Suman Maharjan",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Erica Cuellar",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2011",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/muoi-ban/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; tách câu dài; thêm người lớn khi dùng kéo, tăm bông chỉ lau vành tai",
+  "suaEn": "pictures resized, blank pages removed; a grown-up added for scissors; ear-bud for the outer ear only"
+ }
+}

@@ -1,0 +1,108 @@
+{
+ "id": "g7963",
+ "vi": "Ốc sên tăng tốc!",
+ "en": "Snail Speeds Up!",
+ "seed": 4,
+ "ic": "🐌",
+ "pack": 2,
+ "cover": "7963-0.webp",
+ "pages": [
+  {
+   "vi": "Ốc sên đang rất vội vã, vì ốc sên không muốn lỡ bữa tiệc sinh nhật của em họ!",
+   "en": "Little Snail is in a hurry. He doesn't want to miss his cousin's birthday party!",
+   "img": "7963-1.webp"
+  },
+  {
+   "vi": "Trên đường đi, ốc sên gặp ếch. Ốc sên nói: “Tớ phải nhanh chóng tới nhà chú tớ. Nhưng tớ đi chậm quá!”",
+   "en": "“I must hurry to my uncle's house,” he tells frog. “But I am so slow!”",
+   "img": "7963-2.webp"
+  },
+  {
+   "vi": "Vậy là ếch liền cõng ốc sên trên lưng để đi nhanh hơn.",
+   "en": "The frog puts the snail on his back and off they go!",
+   "img": "7963-3.webp"
+  },
+  {
+   "vi": "Ô kìa! Có ai đó vừa chạy vụt qua trước mặt ốc sên và ếch.",
+   "en": "Whoosh! Who rushes past them?",
+   "img": "7963-4.webp"
+  },
+  {
+   "vi": "A, là chuột! Vậy là ốc sên lại trèo lên lưng chuột và nói: “Cậu có thể đi nhanh hơn ếch không?”",
+   "en": "It's rat! The snail climbs on her back and says, “Can you please go faster than frog?”",
+   "img": "7963-5.webp"
+  },
+  {
+   "vi": "Vù! Ai đó? Cậu ta còn chạy nhanh hơn chuột!",
+   "en": "Brrrm! Who is that? He is faster than rat!",
+   "img": "7963-6.webp"
+  },
+  {
+   "vi": "A, thì ra là thỏ! Thỏ nhảy thật nhanh, đưa ốc sên tới nhà chú.",
+   "en": "It's rabbit! She hops the snail towards home.",
+   "img": "7963-7.webp"
+  },
+  {
+   "vi": "Lộc cộc… lộc cộc… Lại một bạn khác vượt qua thỏ.",
+   "en": "Clip, clop, clip, clop! Another animal rushes past the rabbit.",
+   "img": "7963-8.webp"
+  },
+  {
+   "vi": "A, đó là nghé! Vậy là nghé lại giúp ốc sên đi tiếp.",
+   "en": "It's buffalo calf! Now, she carries the snail.",
+   "img": "7963-9.webp"
+  },
+  {
+   "vi": "Nhìn kìa! Ai thế nhỉ?",
+   "en": "Look! Who is that?",
+   "img": "7963-10.webp"
+  },
+  {
+   "vi": "Thử đoán xem ai đang chở ốc sên nào?",
+   "en": "Now who is carrying snail?",
+   "img": "7963-11.webp"
+  },
+  {
+   "vi": "Đó là nai! “Tốc độ của cậu thật tuyệt vời!”, ốc sên cười và nói với nai.",
+   "en": "It's deer! “Your pace is perfect!” cheers the snail.",
+   "img": "7963-12.webp"
+  },
+  {
+   "vi": "Nhưng đã tới lúc nai phải về nhà rồi. Nai chào tạm biệt ốc sên.",
+   "en": "The deer has to leave. “Good bye, Snail.”",
+   "img": "7963-13.webp"
+  },
+  {
+   "vi": "Ốc sên vẫy chào nai, rồi tìm được một bạn nữa giúp mình đi nhanh hơn.",
+   "en": "The snail waves to deer. Then he finds one last quick friend.",
+   "img": "7963-14.webp"
+  },
+  {
+   "vi": "“Ngựa ơi! Cảm ơn cậu đã giúp tớ tới kịp giờ sinh nhật”, ốc sên nói.",
+   "en": "“Horse, thank you for helping me reach home!” says snail.",
+   "img": "7963-15.webp"
+  },
+  {
+   "vi": "Em họ nói với ốc sên: “Em rất vui được gặp anh! Và may là anh đã tới kịp để ăn bánh sinh nhật!”",
+   "en": "“I'm so happy to see you,” snail's cousin says. “You are just in time for cake.”",
+   "img": "7963-16.webp"
+  }
+ ],
+ "credit": {
+  "title": "Ốc sên tăng tốc!",
+  "titleEn": "Snail Speeds Up!",
+  "author": "Prashaanth Ramalingam",
+  "artist": "Chandana Bandara Samarakoon",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Alisha Berger",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2015",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/oc-sen-tang-toc/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa dấu câu, từ lặp, đưa lời thoại vào ngoặc kép",
+  "suaEn": "pictures resized, blank pages removed; sound words and punctuation changed"
+ }
+}

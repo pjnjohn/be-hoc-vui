@@ -1,0 +1,93 @@
+{
+ "id": "g7964",
+ "vi": "Ba chú mèo con",
+ "en": "The Three Little Kittens",
+ "seed": 2,
+ "ic": "🐱",
+ "pack": 1,
+ "cover": "7964-0.webp",
+ "pages": [
+  {
+   "vi": "Một ngày nọ, ba chú mèo con tình cờ gặp một con chó rất to.",
+   "en": "One day three little kittens meet a big dog.",
+   "img": "7964-1.webp"
+  },
+  {
+   "vi": "Ba chú mèo rất sợ con chó đó.",
+   "en": "The kittens are scared of the dog.",
+   "img": "7964-2.webp"
+  },
+  {
+   "vi": "Ba chú mèo con lao đầu chạy thật nhanh.",
+   "en": "The little kittens run.",
+   "img": "7964-3.webp"
+  },
+  {
+   "vi": "Và chú chó cũng chạy theo.",
+   "en": "And the dog follows them.",
+   "img": "7964-4.webp"
+  },
+  {
+   "vi": "Ba chú mèo con càng chạy nhanh hơn nữa.",
+   "en": "The little kittens run faster and faster!",
+   "img": "7964-5.webp"
+  },
+  {
+   "vi": "Trên đường chạy, ba chú mèo va vào một con chim nhỏ.",
+   "en": "The little kittens run into a little bird.",
+   "img": "7964-6.webp"
+  },
+  {
+   "vi": "Nhưng ba chú mèo vẫn tiếp tục chạy.",
+   "en": "But the little kittens keep on running.",
+   "img": "7964-7.webp"
+  },
+  {
+   "vi": "Ba chú mèo con lại va vào một cậu bé.",
+   "en": "The little kittens run into a little boy.",
+   "img": "7964-8.webp"
+  },
+  {
+   "vi": "Nhưng ba chú mèo con vẫn tiếp tục chạy.",
+   "en": "But the little kittens keep on running.",
+   "img": "7964-9.webp"
+  },
+  {
+   "vi": "Chúng chạy đến một cái cầu gỗ.",
+   "en": "They run towards a long piece of wood.",
+   "img": "7964-10.webp"
+  },
+  {
+   "vi": "“Ôi không! Chúng ta hết đường chạy rồi! Cứu với! Cứu với!”, ba chú mèo vừa khóc vừa nói.",
+   "en": "“Uh oh! We're in trouble now.” “Help! Help!” they cry.",
+   "img": "7964-11.webp"
+  },
+  {
+   "vi": "Chú chó vui vẻ chạy đến chỗ ba chú mèo con. “Mình rất vui khi được chạy thi cùng các bạn!”, chú chó nói.",
+   "en": "The smiling dog runs up to them. “I'm so happy to run with all of you!” he says.",
+   "img": "7964-12.webp"
+  },
+  {
+   "vi": "Thật bất ngờ! Giờ đây, những chú mèo con lại có thêm một người bạn mới.",
+   "en": "What a surprise! Now, the little kittens have a new friend.",
+   "img": "7964-13.webp"
+  }
+ ],
+ "credit": {
+  "title": "Ba chú mèo con",
+  "titleEn": "The Three Little Kittens",
+  "author": "Chou Chinith",
+  "artist": "Youm Kosal",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Magdalena Cooper",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2013",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/ba-chu-meo-con/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa dấu câu và cách xưng hô",
+  "suaEn": "pictures resized, blank pages removed; punctuation and small wording fixes"
+ }
+}

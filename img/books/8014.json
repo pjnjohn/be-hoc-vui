@@ -1,0 +1,83 @@
+{
+ "id": "g8014",
+ "vi": "Con yêu mẹ",
+ "en": "I Love My Mom",
+ "seed": 2,
+ "ic": "💗",
+ "pack": 1,
+ "cover": "8014-0.webp",
+ "pages": [
+  {
+   "vi": "Mẹ tớ tên là Lee. Mẹ làm việc chăm chỉ suốt ngày. Và tớ học được rất nhiều điều từ mẹ!",
+   "en": "My mom’s name is Lee. She works hard all the time. And I learn so much from her!",
+   "img": "8014-1.webp"
+  },
+  {
+   "vi": "Khi mẹ nấu ăn thì tớ cũng học được cách nấu ăn.",
+   "en": "When my mom cooks, I learn to cook too.",
+   "img": "8014-2.webp"
+  },
+  {
+   "vi": "Khi mẹ tưới hoa thì tớ cũng học được cách tưới hoa.",
+   "en": "When she waters the flowers, I learn to water the flowers too.",
+   "img": "8014-3.webp"
+  },
+  {
+   "vi": "Khi mẹ giặt quần áo, tớ cũng học được cách giặt quần áo.",
+   "en": "When she washes our clothes, I learn to wash our clothes too.",
+   "img": "8014-4.webp"
+  },
+  {
+   "vi": "Khi mẹ phơi quần áo, tớ cũng học được cách phơi quần áo.",
+   "en": "When she dries our clothes, I learn to dry our clothes too.",
+   "img": "8014-5.webp"
+  },
+  {
+   "vi": "Mẹ mua cho tớ một chiếc xe đạp và dạy tớ cách đi xe.",
+   "en": "My mom also bought me a bicycle, and she taught me how to ride it.",
+   "img": "8014-6.webp"
+  },
+  {
+   "vi": "Khi tớ đạp xe và reo lên “Yeah!”, mẹ mỉm cười.",
+   "en": "As I ride my bicycle, my mom smiles when I go “Whee!”",
+   "img": "8014-7.webp"
+  },
+  {
+   "vi": "Buổi tối, mẹ tớ dọn giường. Vậy là tớ cũng học được cách dọn giường.",
+   "en": "At night, my mom makes the bed. I learn how to make the bed too.",
+   "img": "8014-8.webp"
+  },
+  {
+   "vi": "Trước khi đi ngủ, mẹ kể chuyện cho tớ nghe.",
+   "en": "Before bedtime, my mom tells me stories.",
+   "img": "8014-9.webp"
+  },
+  {
+   "vi": "Khi tớ buồn ngủ, mẹ hát ru cho tớ.",
+   "en": "When I'm sleepy, my mom sings me a lullaby.",
+   "img": "8014-10.webp"
+  },
+  {
+   "vi": "Tớ yêu mẹ nhiều lắm!",
+   "en": "I love my mom so much!",
+   "img": "8014-11.webp"
+  }
+ ],
+ "credit": {
+  "title": "Con yêu mẹ",
+  "titleEn": "I Love My Mom",
+  "author": "Fongsamay Phommaxay",
+  "artist": "Nivong Sengsakoun",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Stephanie Wei",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2016",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/con-yeu-me/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; viết lại một câu",
+  "suaEn": "pictures resized, blank pages removed; one sentence shortened"
+ }
+}

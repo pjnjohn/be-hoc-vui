@@ -1,0 +1,73 @@
+{
+ "id": "g8074",
+ "vi": "Những chiếc bút chì màu",
+ "en": "Colouring Pencils",
+ "seed": 4,
+ "ic": "🖍️",
+ "pack": 2,
+ "cover": "8074-0.webp",
+ "pages": [
+  {
+   "vi": "Mẹ của Toto mua cho cậu một hộp bút chì màu mới. Cậu ấy rất vui. “Con cảm ơn mẹ ạ!”, Toto mừng rỡ nói.",
+   "en": "To To’s mom buys him a box of colouring pencils. He is very happy. “Thank you, Ma!” he says.",
+   "img": "8074-1.webp"
+  },
+  {
+   "vi": "Trong hộp, những chiếc bút chì màu đang rất sợ hãi. Bút chì vàng nói: “Tớ không muốn ra khỏi cái hộp này đâu!” Bút chì đỏ kêu lên: “Tớ sợ Toto sẽ làm tớ đau!”",
+   "en": "The pencils in the box are scared. “I don’t want to get out of the box,” says the yellow pencil. “I'm afraid To To might wear me out!” the red pencil exclaims.",
+   "img": "8074-2.webp"
+  },
+  {
+   "vi": "Bút chì xanh nói: “Tớ cũng sợ! Nhưng chúng mình thử ra khỏi chiếc hộp và khám phá một chút xem sao!”",
+   "en": "“Yes, I’m afraid, too,” says the blue pencil. “But let’s get out and explore.”",
+   "img": "8074-3.webp"
+  },
+  {
+   "vi": "Ra khỏi hộp, những chiếc bút chì thấy một cuốn sách tô màu đặt trên bàn. Bút chì đỏ thốt lên: “Nhìn này, những bức tranh này đẹp quá!” Bút chì vàng vui sướng: “Tớ thích những bức tranh này!” Bút chì xanh tán thành: “Tớ cũng thích chúng!”",
+   "en": "Outside the box, the colouring pencils spot a colouring book on the table. “Hey, these pictures are so creative!” says the red pencil. “I like these pictures,” cries the yellow pencil. “I like them too,” agrees the blue pencil.",
+   "img": "8074-4.webp"
+  },
+  {
+   "vi": "“Nhưng tại sao những bức tranh này lại chẳng có màu gì nhỉ?”, bút chì xanh thắc mắc. Bút chì vàng trả lời: “Tớ không biết.” Bút chì đỏ nói: “Tớ cũng không biết.” Sách tô màu liền nói: “Vì nếu không có các cậu, những bức tranh này sẽ chẳng bao giờ có màu.”",
+   "en": "“But why are these pictures not coloured?” asks the blue pencil. “I don’t know,” says the yellow pencil. “I don’t know either,” says the red pencil. “Well, without coloured pencils like you, these pictures will never have colours,” says the colouring book.",
+   "img": "8074-5.webp"
+  },
+  {
+   "vi": "Bút chì đỏ nói: “Tớ sợ Toto sẽ mạnh tay với chúng ta. Thế thì đau lắm! Nhưng tớ cũng muốn những bức tranh này đẹp hơn.” Bút chì xanh hỏi: “Vậy chúng ta nên làm gì nhỉ?” Bút chì vàng nói: “Chúng ta hãy quay lại chiếc hộp kia đi.”",
+   "en": "“I’m worried that To To might use us too roughly. That will hurt!” says the red pencil. “But I also want these pictures to look beautiful.” “Well, what can we do?” asks the blue pencil. “Let’s get back into the box,” says the yellow pencil.",
+   "img": "8074-6.webp"
+  },
+  {
+   "vi": "Ngay sau đó, Toto lấy những chiếc bút chì ra. Cậu bé nói: “Tớ sẽ tô màu cho tất cả các tranh.” Và cậu nhẹ nhàng tô màu cho từng bức tranh trong sách.",
+   "en": "Soon, To To takes out the pencils. “I will colour all my pictures!” he says happily. He uses the pencils gently to colour the pictures in his colouring book.",
+   "img": "8074-7.webp"
+  },
+  {
+   "vi": "Khi Toto rời đi, những chiếc bút chì ngắm nhìn các bức tranh cậu vừa tô. Bút chì đỏ nói: “Những bức tranh này đẹp làm sao!” Bút chì vàng nói: “Tớ thích những bức tranh này!” Bút chì xanh thốt lên: “Tớ cũng thế!”",
+   "en": "When he's gone, the colouring pencils look at the pictures that To To has coloured. “These pictures look beautiful!” says the red pencil. “I love them!” says the yellow pencil. “Me too!” cries the blue pencil.",
+   "img": "8074-8.webp"
+  },
+  {
+   "vi": "Cuối cùng, tất cả các bút chì màu cùng quyết định: “Chúng mình sẽ làm cho mọi bức tranh trên thế giới rực rỡ như thế này nhé!”",
+   "en": "All the colouring pencils make a decision together. “We want all the pictures in the world to have beautiful colours like this!” they say.",
+   "img": "8074-9.webp"
+  }
+ ],
+ "credit": {
+  "title": "Những chiếc bút chì màu",
+  "titleEn": "Colouring Pencils",
+  "author": "Long Ravy",
+  "artist": "Youm Kosal",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Gouri Srinidhi",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2014",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/nhung-chiec-but-chi-mau/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; đưa lời thoại vào ngoặc kép, sửa vài chỗ dùng từ",
+  "suaEn": "pictures resized, blank pages removed; punctuation fixed"
+ }
+}

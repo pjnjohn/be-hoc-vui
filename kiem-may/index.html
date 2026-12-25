@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Đo tốc độ máy cho Studio</title>
+<style>
+  body{margin:0;font-family:-apple-system,system-ui,sans-serif;background:#f6f3fb;color:#3a3450;}
+  main{max-width:760px;margin:0 auto;padding:18px;}
+  h1{font-size:24px;margin:6px 0 4px;}
+  p{line-height:1.5;margin:8px 0;}
+  .card{background:#fff;border-radius:18px;padding:16px;margin:12px 0;box-shadow:0 2px 10px rgba(80,60,120,.08);}
+  button{font-size:19px;padding:14px 22px;border:0;border-radius:14px;background:#8b7fd6;color:#fff;margin:6px 6px 6px 0;}
+  button.alt{background:#e7e2f7;color:#3a3450;}
+  button:disabled{opacity:.45;}
+  #stage{position:relative;width:100%;max-width:480px;margin:8px auto;display:none;}
+  #view{width:100%;border-radius:14px;background:#222;display:block;}
+  #now{font-size:20px;font-weight:600;margin:8px 0;}
+  #bar{height:10px;background:#eee;border-radius:6px;overflow:hidden;}
+  #bar i{display:block;height:100%;width:0;background:#8bd3b0;transition:width .3s;}
+  table{border-collapse:collapse;width:100%;font-size:15px;}
+  th,td{text-align:left;padding:6px 4px;border-bottom:1px solid #eee;vertical-align:top;}
+  #verdict{font-size:18px;font-weight:600;}
+  textarea{width:100%;height:180px;font-size:12px;border-radius:10px;border:1px solid #ddd;padding:8px;box-sizing:border-box;}
+  .hide{display:none;}
+  .small{font-size:14px;color:#6b6585;}
+</style>
+</head>
+<body>
+<main>
+  <h1>📏 Đo tốc độ máy cho Studio</h1>
+  <div class="card" id="intro">
+    <p>Trang này đo xem iPad nhận <b>khuôn mặt</b> và <b>tư thế</b> (cho trò nhảy) nhanh tới đâu, và có nhận ra bé không.</p>
+    <p>Hình camera <b>chỉ xử lý trong máy</b>, không lưu, không gửi đi. Trang chỉ ghi lại các con số.</p>
+    <p><b>Cách làm</b> (khoảng 2 phút):</p>
+    <p>1. Cắm sạc nếu được, đóng các ứng dụng khác.<br>
+       2. Dựng iPad như khi bé chơi Studio.<br>
+       3. Phần đầu: một người ngồi trước máy (đo mặt).<br>
+       4. Đến phần tư thế, trang sẽ dừng lại nhờ <b>bé đứng lùi ra 1,5–2 m</b>, rồi bé nhảy, vẫy tay tự do.<br>
+       5. Xong, bấm <b>Sao chép kết quả</b> và gửi cho Claude.</p>
+    <button id="go">▶️ Bắt đầu đo</button>
+    <label class="small"><input type="checkbox" id="long"> Đo thêm 3 phút xem máy có nóng, chậm dần không</label>
+    <p><b>🎤 Đo âm thanh cho 🎭 Giọng đóng vai</b> (khoảng 25 giây): ghi 5 giây micro, thử giải mã tệp vừa ghi, đo thời gian xử lý 15 giây tiếng. Tiếng chỉ xử lý trong máy, không lưu, không gửi đi.</p>
+    <button id="aud" class="alt">🎤 Đo âm thanh</button>
+  </div>
+
+  <div class="card hide" id="run">
+    <div id="now">Đang chuẩn bị…</div>
+    <div id="bar"><i></i></div>
+    <div id="stage"><canvas id="view"></canvas></div>
+    <div id="pause" class="hide">
+      <p><b>Bây giờ đo tư thế.</b> Nhờ bé đứng lùi ra khoảng 1,5–2 m, thấy được nửa người trở lên (thấy cả chân càng tốt), rồi nhảy, vẫy tay tự do.</p>
+      <button id="cont">💃 Bé đứng sẵn rồi – đo tiếp</button>
+    </div>
+  </div>
+
+  <div class="card hide" id="out">
+    <div id="verdict"></div>
+    <table id="tbl"></table>
+    <p class="small" id="notes"></p>
+    <button id="copy">📋 Sao chép kết quả</button>
+    <button class="alt" id="again">Đo lại</button>
+    <textarea id="txt" readonly></textarea>
+  </div>
+</main>
+<script src="../js/studio-voice.js"></script>
+<script>
+/* bản 178: phép đo âm thanh – ghi 5 giây micro, decodeAudioData tệp vừa ghi, render offline 15 giây qua chuỗi giọng chuột */
+async function audioTest(){
+  const out = [], put = (k, ok, more) => out.push((ok ? '✅ ' : '❌ ') + k + ': ' + (ok ? 'được' : 'lỗi') + (more ? ' (' + more + ')' : ''));
+  $('intro').classList.add('hide'); $('out').classList.add('hide'); $('run').classList.remove('hide'); $('stage').style.display = 'none';
+  let blob = null, mime = '', ctx = null, s = null;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext; ctx = new AC(); try { await ctx.resume(); } catch (e) {}
+    setNow('Xin quyền micro… rồi nói vài câu trong 5 giây', 0.05);
+    s = await navigator.mediaDevices.getUserMedia({ audio: true });
+    const src = ctx.createMediaStreamSource(s), dest = ctx.createMediaStreamDestination(); src.connect(dest);
+    for (const m of ['audio/mp4', 'audio/webm;codecs=opus', 'audio/webm']) { try { if (MediaRecorder.isTypeSupported(m)) { mime = m; break; } } catch (e) {} }
+    const mr = new MediaRecorder(dest.stream, mime ? { mimeType: mime, audioBitsPerSecond: 64000 } : {}), ch = [];
+    mr.ondataavailable = e => { if (e.data && e.data.size) ch.push(e.data); };
+    const t0 = performance.now(); mr.start(500);
+    for (let k = 1; k <= 5; k++) { await new Promise(r => setTimeout(r, 1000)); setNow('Đang ghi… ' + (5 - k) + ' giây', 0.05 + k * 0.1); }
+    await new Promise(r => { let d = false; const f = () => { if (!d) { d = true; r(); } }; mr.onstop = () => setTimeout(f, 60); mr.stop(); setTimeout(f, 1500); });
+    blob = new Blob(ch, { type: (mr.mimeType || mime).split(';')[0] });
+    put('Ghi 5 giây micro', blob.size > 0, (blob.type || '?') + ', ' + Math.round(blob.size / 1024) + ' KB, ' + Math.round(performance.now() - t0) + ' ms');
+  } catch (e) { put('Ghi 5 giây micro', false, (e && (e.name || e.message)) || e); }
+  try { s && s.getTracks().forEach(t => t.stop()); } catch (e) {}
+  if (blob && blob.size) {
+    setNow('Thử giải mã tệp vừa ghi…', 0.7);
+    try { const ab = await blob.arrayBuffer(), t = performance.now(); const buf = await new Promise((ok, no) => { const p = ctx.decodeAudioData(ab, ok, no); if (p && p.catch) p.catch(no); });
+      put('Giải mã tệp vừa ghi (decodeAudioData)', true, buf.numberOfChannels + ' kênh, ' + buf.duration.toFixed(1) + ' giây, ' + Math.round(performance.now() - t) + ' ms');
+    } catch (e) { put('Giải mã tệp vừa ghi (decodeAudioData)', false, ((e && (e.name || e.message)) || 'không rõ') + ' – máy này sẽ không hiện dải giọng'); }
+  }
+  setNow('Đo xử lý offline 15 giây…', 0.85);
+  try { const OAC = window.OfflineAudioContext || window.webkitOfflineAudioContext, sr = 44100, oc = new OAC(1, sr * 15, sr), b = oc.createBuffer(1, sr * 15, sr), d = b.getChannelData(0);
+    for (let i = 0; i < d.length; i++) d[i] = 0.3 * Math.sin(i / sr * 2 * Math.PI * (220 + 80 * Math.sin(i / sr * 3)));
+    const src = oc.createBufferSource(); src.buffer = b; const g = buildVoiceGraph(oc, 'mouse', 0); src.connect(g.input); g.output.connect(oc.destination); src.start(0);
+    const t = performance.now(); await new Promise((ok, no) => { oc.oncomplete = ok; const p = oc.startRendering(); if (p && p.catch) p.catch(no); });
+    put('Xử lý offline 15 giây (giọng chuột)', true, Math.round(performance.now() - t) + ' ms');
+  } catch (e) { put('Xử lý offline 15 giây (giọng chuột)', false, (e && (e.name || e.message)) || e); }
+  try { ctx && ctx.close(); } catch (e) {}
+  $('run').classList.add('hide'); $('out').classList.remove('hide');
+  $('verdict').textContent = out.every(x => x.indexOf('✅') === 0) ? '✅ Máy này dùng được 🎭 Giọng đóng vai.' : '🔶 Có phép đo lỗi – xem từng dòng bên dưới.';
+  $('tbl').innerHTML = out.map(x => '<tr><td>' + x + '</td></tr>').join(''); $('notes').textContent = 'Tiếng chỉ xử lý trong máy, không lưu, không gửi đi.';
+  $('txt').value = ['ĐO ÂM THANH STUDIO – ' + new Date().toISOString(), 'Máy: ' + navigator.userAgent].concat(out).join('\n');
+}
+document.addEventListener('DOMContentLoaded', () => { const b = document.getElementById('aud'); if (b) b.onclick = audioTest; });
+</script>
+<video id="cam" playsinline muted style="display:none"></video>
+<script>
+'use strict';
+const $ = id => document.getElementById(id);
+const base = new URL('../vendor/mediapipe/', location.href).href;
+const cam = $('cam'), view = $('view'), vx = view.getContext('2d');
+let worker = null, stream = null, results = [], info = {}, notes = [];
+
+function setNow(t, p){ $('now').textContent = t; if (p != null) $('bar').firstChild.style.width = Math.round(p * 100) + '%'; }
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const med = a => { if (!a.length) return 0; const b = a.slice().sort((x, y) => x - y); return b[Math.floor(b.length / 2)]; };
+const pct = (a, q) => { if (!a.length) return 0; const b = a.slice().sort((x, y) => x - y); return b[Math.min(b.length - 1, Math.floor(b.length * q))]; };
+const r1 = x => Math.round(x * 10) / 10;
+
+function ask(msg, wait){   // gửi lệnh cho worker, chờ câu trả lời loại wait
+  return new Promise((res, rej) => {
+    const on = e => { const d = e.data || {};
+      if (d.type === wait || d.type === 'error') { worker.removeEventListener('message', on); d.type === 'error' ? rej(new Error(d.msg)) : res(d); } };
+    worker.addEventListener('message', on); worker.postMessage(msg);
+  });
+}
+
+// vẽ khung camera (lật gương) + bộ xương nếu có
+const BONES = [[11,12],[11,13],[13,15],[12,14],[14,16],[11,23],[12,24],[23,24],[23,25],[25,27],[24,26],[26,28]];
+let lastPts = null;
+function draw(){
+  if (!cam.videoWidth) return;
+  if (view.width !== cam.videoWidth){ view.width = cam.videoWidth; view.height = cam.videoHeight; }
+  const W = view.width, H = view.height;
+  vx.save(); vx.translate(W, 0); vx.scale(-1, 1); vx.drawImage(cam, 0, 0, W, H);
+  if (lastPts){ vx.lineWidth = Math.max(3, W / 120); vx.strokeStyle = '#8bd3b0'; vx.fillStyle = '#fff';
+    for (const [a, b] of BONES){ const p = lastPts[a], q = lastPts[b]; if (p[2] < 0.5 || q[2] < 0.5) continue;
+      vx.beginPath(); vx.moveTo(p[0] * W, p[1] * H); vx.lineTo(q[0] * W, q[1] * H); vx.stroke(); } }
+  vx.restore();
+}
+
+// đo khung giao diện/giây trong lúc nhận diện chạy
+let rafN = 0, rafOn = false;
+function rafLoop(){ if (!rafOn) return; rafN++; draw(); requestAnimationFrame(rafLoop); }
+
+// đo cử động không dùng AI: khung 64×48 xám, so với khung trước
+async function testMotion(sec){
+  const c = document.createElement('canvas'); c.width = 64; c.height = 48; const x = c.getContext('2d', { willReadFrequently: true });
+  let prev = null; const ms = []; const t0 = performance.now(); rafN = 0;
+  while (performance.now() - t0 < sec * 1000){
+    const a = performance.now(); x.drawImage(cam, 0, 0, 64, 48); const d = x.getImageData(0, 0, 64, 48).data; let s = 0;
+    const g = new Uint8Array(64 * 48); for (let i = 0; i < g.length; i++){ g[i] = (d[i * 4] * 3 + d[i * 4 + 1] * 6 + d[i * 4 + 2]) / 10; if (prev) s += Math.abs(g[i] - prev[i]); }
+    prev = g; ms.push(performance.now() - a);
+    setNow('Đo cử động (không dùng AI)…', (performance.now() - t0) / (sec * 1000));
+    await new Promise(r => requestAnimationFrame(r));
+  }
+  const dur = (performance.now() - t0) / 1000;
+  results.push({ name: 'Cử động (không AI, 64×48)', rate: ms.length / dur, med: med(ms), p90: pct(ms, 0.9), found: null, vis: null, fps: rafN / dur });
+}
+
+// đo một tác vụ nhận diện: gửi khung mới mỗi khi worker trả lời xong (giống Studio)
+async function testTask(label, plan, sec, size, trend){
+  const ms = {}, cnt = {}, fnd = {}, vis = []; let n = 0; rafN = 0; const t0 = performance.now(); const tr = [];
+  let bucket = [], bucketT = t0;
+  while (performance.now() - t0 < sec * 1000){
+    const task = plan[n % plan.length]; n++;
+    const bmp = await createImageBitmap(cam);
+    const d = await new Promise((res, rej) => {
+      const on = e => { const m = e.data || {}; if (m.type === 'res' || m.type === 'error'){ worker.removeEventListener('message', on); m.type === 'error' ? rej(new Error(m.msg)) : res(m); } };
+      worker.addEventListener('message', on);
+      worker.postMessage({ type: 'frame', bmp, t: performance.now(), task, size }, [bmp]);
+    });
+    (ms[task] = ms[task] || []).push(d.ms); cnt[task] = (cnt[task] || 0) + 1; if (d.found) fnd[task] = (fnd[task] || 0) + 1;
+    if (task === 'pose'){ lastPts = d.pts; if (d.found) vis.push(d.vis); }
+    if (trend){ bucket.push(d.ms); if (performance.now() - bucketT >= 30000){ tr.push(r1(med(bucket))); bucket = []; bucketT = performance.now(); } }
+    setNow(label + '…', (performance.now() - t0) / (sec * 1000));
+  }
+  const dur = (performance.now() - t0) / 1000, all = [].concat(...Object.values(ms));
+  const row = { name: label, rate: all.length / dur, med: med(all), p90: pct(all, 0.9), fps: rafN / dur,
+    found: plan.map(k => (k === 'face' ? 'mặt ' : 'người ') + Math.round(100 * (fnd[k] || 0) / Math.max(1, cnt[k])) + '%').filter((v, i, a) => a.indexOf(v) === i).join(', '),
+    vis: vis.length ? med(vis) : null };
+  if (trend){ if (bucket.length) tr.push(r1(med(bucket))); row.trend = tr; }
+  results.push(row); lastPts = null;
+}
+
+async function run(){
+  $('intro').classList.add('hide'); $('out').classList.add('hide'); $('run').classList.remove('hide');
+  results = []; notes = [];
+  info = { ua: navigator.userAgent, cores: navigator.hardwareConcurrency || '?', mem: navigator.deviceMemory || '?',
+    screen: screen.width + '×' + screen.height + ' @' + (window.devicePixelRatio || 1),
+    standalone: !!(navigator.standalone || (window.matchMedia && matchMedia('(display-mode: standalone)').matches)),
+    offscreen: typeof OffscreenCanvas !== 'undefined', time: new Date().toISOString() };
+  try {
+    setNow('Xin quyền camera…', 0);
+    stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'user', width: { ideal: 960 }, height: { ideal: 960 } }, audio: false });
+    cam.srcObject = stream; await cam.play(); info.video = cam.videoWidth + '×' + cam.videoHeight;
+    $('stage').style.display = 'block'; rafOn = true; requestAnimationFrame(rafLoop);
+
+    await testMotion(8);
+
+    setNow('Nạp bộ nhận diện…', 0);
+    worker = new Worker('do-worker.js', { type: 'module' });
+    await ask({ type: 'init', base }, 'ready');
+    const lf = await ask({ type: 'load', task: 'face' }, 'loaded'); info.loadFace = Math.round(lf.ms) + ' ms';
+    await testTask('Mặt (như Studio, nguyên khung)', ['face'], 15, 0);
+
+    const lp = await ask({ type: 'load', task: 'pose' }, 'loaded'); info.loadPose = Math.round(lp.ms) + ' ms';
+    setNow('Chờ bé đứng vào chỗ…', 0); $('pause').classList.remove('hide');
+    await new Promise(r => { $('cont').onclick = r; }); $('pause').classList.add('hide');
+    await testTask('Tư thế lite, khung 256 px', ['pose'], 15, 256);
+    await testTask('Tư thế lite, khung 320 px', ['pose'], 15, 320);
+    await testTask('Tư thế lite, nguyên khung', ['pose'], 12, 0);
+    await testTask('Mặt + tư thế xen kẽ (256 px)', ['face', 'pose'], 15, 256);
+    if ($('long').checked) await testTask('Tư thế 256 px chạy 3 phút (trung vị ms mỗi 30 giây)', ['pose'], 180, 256, true);
+  } catch (err) {
+    notes.push('Lỗi: ' + ((err && err.message) || err));
+  }
+  rafOn = false; try { stream && stream.getTracks().forEach(t => t.stop()); } catch (e) {} try { worker && worker.terminate(); } catch (e) {} worker = null;
+  show();
+}
+
+function tier(){
+  const p = results.find(r => r.name.indexOf('256') > 0 && r.name.indexOf('Tư thế') === 0), both = results.find(r => r.name.indexOf('xen kẽ') > 0);
+  if (!p) return 'Chưa đo được tư thế – xem dòng lỗi bên dưới.';
+  if (both && both.rate >= 24) return '✅ Máy khoẻ: chạy được tư thế cùng các hiệu ứng khác.';
+  if (p.rate >= 12) return '✅ Đủ cho nhảy theo tư thế (khi nhảy thì tắt mặt, tay, phông nền).';
+  if (p.rate >= 6) return '🔶 Tạm được: tư thế chạy cách khung, chỉ bật riêng khi nhảy.';
+  return '🔵 Máy chậm: nên dùng chế độ đo cử động (không AI) cho trò nhảy.';
+}
+
+function show(){
+  $('run').classList.add('hide'); $('out').classList.remove('hide');
+  $('verdict').textContent = tier();
+  let h = '<tr><th>Phép đo</th><th>Lần/giây</th><th>ms (giữa / chậm)</th><th>Thấy</th><th>Giao diện</th></tr>';
+  for (const r of results) h += '<tr><td>' + r.name + (r.trend ? '<br><span class="small">' + r.trend.join(' → ') + ' ms</span>' : '') + '</td><td>' + r1(r.rate) + '</td><td>' + r1(r.med) + ' / ' + r1(r.p90) + '</td><td>' +
+    (r.found || '–') + (r.vis != null ? '<br><span class="small">khớp rõ ' + Math.round(r.vis * 100) + '%</span>' : '') + '</td><td>' + Math.round(r.fps) + ' khung/giây</td></tr>';
+  $('tbl').innerHTML = h;
+  $('notes').textContent = notes.join(' · ') || 'Lần/giây: số lần nhận diện mỗi giây (càng cao càng mượt). ms chậm = 10% lần chậm nhất. Giao diện: hình trên màn có mượt không (60 là mượt).';
+  const lines = ['ĐO TỐC ĐỘ STUDIO – ' + info.time, 'Máy: ' + info.ua, 'Nhân CPU: ' + info.cores + ' · RAM: ' + info.mem + ' · Màn: ' + info.screen + ' · Camera: ' + (info.video || '?') +
+    ' · Màn hình chính: ' + (info.standalone ? 'có' : 'không') + ' · OffscreenCanvas: ' + (info.offscreen ? 'có' : 'không'),
+    'Nạp mặt: ' + (info.loadFace || '?') + ' · Nạp tư thế: ' + (info.loadPose || '?'), 'Kết luận: ' + tier()];
+  for (const r of results) lines.push('- ' + r.name + ': ' + r1(r.rate) + ' lần/s, ms giữa ' + r1(r.med) + ', chậm ' + r1(r.p90) + ', thấy ' + (r.found || '–') +
+    (r.vis != null ? ', khớp rõ ' + Math.round(r.vis * 100) + '%' : '') + ', giao diện ' + Math.round(r.fps) + ' fps' + (r.trend ? ', xu hướng ' + r.trend.join('→') : ''));
+  if (notes.length) lines.push(notes.join(' · '));
+  $('txt').value = lines.join('\n');
+}
+
+$('go').onclick = run;
+$('again').onclick = () => { $('out').classList.add('hide'); $('intro').classList.remove('hide'); };
+$('copy').onclick = async () => {
+  const t = $('txt').value;
+  try { await navigator.clipboard.writeText(t); $('copy').textContent = '✅ Đã sao chép'; }
+  catch (e) { $('txt').select(); document.execCommand('copy'); $('copy').textContent = '✅ Đã chọn – bấm Sao chép'; }
+};
+if (!window.isSecureContext || !(navigator.mediaDevices && navigator.mediaDevices.getUserMedia)) {
+  $('go').disabled = true; $('intro').insertAdjacentHTML('beforeend', '<p><b>Trang cần mở qua https để dùng camera.</b></p>');
+}
+</script>
+</body>
+</html>

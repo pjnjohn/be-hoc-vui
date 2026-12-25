@@ -1,0 +1,88 @@
+{
+ "id": "g8105",
+ "vi": "Thời gian biểu của Momo",
+ "en": "Momo's Timetable",
+ "seed": 1,
+ "ic": "⏰",
+ "pack": 1,
+ "cover": "8105-0.webp",
+ "pages": [
+  {
+   "vi": "6 giờ sáng, Momo thức dậy.",
+   "en": "At 6:00 a.m., Momo wakes up.",
+   "img": "8105-1.webp"
+  },
+  {
+   "vi": "Momo đi học lúc 7 giờ sáng.",
+   "en": "At 7:00 a.m., Momo goes to school.",
+   "img": "8105-2.webp"
+  },
+  {
+   "vi": "Lúc 8 giờ sáng, Momo học đọc.",
+   "en": "At 8:00 a.m., Momo learns to read.",
+   "img": "8105-3.webp"
+  },
+  {
+   "vi": "Lúc 9 giờ sáng, Momo học đếm.",
+   "en": "At 9:00 a.m., Momo learns to count.",
+   "img": "8105-4.webp"
+  },
+  {
+   "vi": "Momo học viết lúc 10 giờ sáng.",
+   "en": "At 10:00 a.m., Momo learns to write.",
+   "img": "8105-5.webp"
+  },
+  {
+   "vi": "11 giờ trưa, Momo tan trường.",
+   "en": "At 11:00 a.m., Momo leaves school.",
+   "img": "8105-6.webp"
+  },
+  {
+   "vi": "12 giờ trưa, Momo ăn trưa.",
+   "en": "At 12:00 p.m., Momo eats lunch.",
+   "img": "8105-7.webp"
+  },
+  {
+   "vi": "1 giờ chiều, Momo phụ giúp bố mẹ.",
+   "en": "At 1:00 p.m., Momo helps her parents.",
+   "img": "8105-8.webp"
+  },
+  {
+   "vi": "Lúc 2 giờ chiều, Momo ăn bữa phụ.",
+   "en": "At 2:00 p.m., Momo has an afternoon snack.",
+   "img": "8105-9.webp"
+  },
+  {
+   "vi": "Momo vẽ tranh lúc 3 giờ chiều.",
+   "en": "At 3:00 p.m., Momo draws.",
+   "img": "8105-10.webp"
+  },
+  {
+   "vi": "Lúc 4 giờ chiều, Momo chơi bóng cùng anh trai.",
+   "en": "At 4:00 p.m., Momo plays football with her brother.",
+   "img": "8105-11.webp"
+  },
+  {
+   "vi": "5 giờ chiều, Momo đi tắm.",
+   "en": "At 5:00 p.m., Momo takes a shower.",
+   "img": "8105-12.webp"
+  }
+ ],
+ "credit": {
+  "title": "Thời gian biểu của Momo",
+  "titleEn": "Momo's Timetable",
+  "author": "Komar Rien Komar Cheh",
+  "artist": "Seat Sopheap",
+  "trans": "Ngọc Anh Nguyễn, phương đàm, Nguyễn Thị Hường Lý",
+  "by": "",
+  "enTrans": "",
+  "pub": "The Asia Foundation",
+  "via": "Let's Read",
+  "year": "2019",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/thoi-gian-bieu-cua-momo/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; thêm buổi vào giờ ở hai trang",
+  "suaEn": "pictures resized, blank pages removed; time of day added on two pages"
+ }
+}

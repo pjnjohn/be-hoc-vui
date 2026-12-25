@@ -1,0 +1,98 @@
+{
+ "id": "g8120",
+ "vi": "Xe ba bánh của Chaku",
+ "en": "Chaku's Cycle",
+ "seed": 2,
+ "ic": "🚲",
+ "pack": 2,
+ "cover": "8120-0.webp",
+ "pages": [
+  {
+   "vi": "Chaku thích chơi đùa cùng các bạn.",
+   "en": "Chaku liked to play with his friends.",
+   "img": "8120-1.webp"
+  },
+  {
+   "vi": "Cậu rất thích chiếc xe ba bánh của Lila.",
+   "en": "He liked Lila’s tricycle.",
+   "img": "8120-2.webp"
+  },
+  {
+   "vi": "Chaku quyết định tự làm một chiếc xe ba bánh như thế.",
+   "en": "Chaku decided to make his own tricycle.",
+   "img": "8120-3.webp"
+  },
+  {
+   "vi": "Chaku đi tìm một vài khúc gỗ.",
+   "en": "Chaku looked for logs.",
+   "img": "8120-4.webp"
+  },
+  {
+   "vi": "Cậu nhớ ra là cần cả búa và một ít đinh.",
+   "en": "Chaku remembered he also needed nails and hammer.",
+   "img": "8120-5.webp"
+  },
+  {
+   "vi": "Cậu chạy tới chỗ chú để nhờ giúp đỡ.",
+   "en": "Chaku went to his uncle for help.",
+   "img": "8120-6.webp"
+  },
+  {
+   "vi": "Chú cho Chaku mượn dụng cụ. Chú dặn Chaku phải dùng búa cẩn thận.",
+   "en": "Chaku’s uncle gave him the tools. Uncle asked Chaku to be careful.",
+   "img": "8120-7.webp"
+  },
+  {
+   "vi": "Chaku nghĩ cách để lắp một chiếc xe ba bánh.",
+   "en": "Chaku thought about how to build his tricycle.",
+   "img": "8120-8.webp"
+  },
+  {
+   "vi": "Chaku bắt đầu làm.",
+   "en": "Chaku started to build.",
+   "img": "8120-9.webp"
+  },
+  {
+   "vi": "Chiếc xe trông thật xinh! Nhưng nó có vẻ chưa chắc chắn cho lắm.",
+   "en": "What a lovely tricycle! But it was not stable.",
+   "img": "8120-10.webp"
+  },
+  {
+   "vi": "Lila nhìn thấy Chaku đang loay hoay bên chiếc xe. Cô bé quyết định tới giúp.",
+   "en": "Lila saw Chaku's trouble. She decided to help.",
+   "img": "8120-11.webp"
+  },
+  {
+   "vi": "Hai bạn cùng nhau làm một chiếc xe ba bánh thật chắc chắn.",
+   "en": "Together, they made a strong tricycle.",
+   "img": "8120-12.webp"
+  },
+  {
+   "vi": "Chaku đạp xe đi khắp nơi.",
+   "en": "Chaku rode his tricycle wherever he went.",
+   "img": "8120-13.webp"
+  },
+  {
+   "vi": "Nhưng Chaku thích nhất là được đạp xe cùng Lila.",
+   "en": "But his favorite time was when he and Lila cycled together.",
+   "img": "8120-14.webp"
+  }
+ ],
+ "credit": {
+  "title": "Xe ba bánh của Chaku",
+  "titleEn": "Chaku's Cycle",
+  "author": "Upendo Maria",
+  "artist": "Iddi Marumba",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2016",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/xe-ba-banh-cua-chaku/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa tên nhân vật viết sai và dấu câu",
+  "suaEn": "pictures resized, blank pages removed; a misspelled name fixed in Vietnamese"
+ }
+}

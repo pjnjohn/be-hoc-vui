@@ -1,0 +1,98 @@
+{
+ "id": "g8021",
+ "vi": "Hai con chuột",
+ "en": "Two Mice",
+ "seed": 4,
+ "ic": "🐭",
+ "pack": 2,
+ "cover": "8021-0.webp",
+ "pages": [
+  {
+   "vi": "Một ngày nọ, có một con chuột nhỏ trèo lên một chiếc bàn để tìm thức ăn. “Ồ! Cái này trông ngon thế nhỉ?”, chuột ta thốt lên.",
+   "en": "One day, a little mouse climbed onto the table to explore. “Oooh, yum! This looks tasty.”",
+   "img": "8021-1.webp"
+  },
+  {
+   "vi": "Thế rồi một tiếng khóc vang lên: “A, đau quá! Ai đang cắn tôi vậy?”",
+   "en": "“Ow! Ow! Who’s hurting me?” cried a voice.",
+   "img": "8021-2.webp"
+  },
+  {
+   "vi": "Chuột ta liền hỏi: “Ai đấy?” Tiếng kia đáp: “Tôi là một con chuột.” Chuột ta ngạc nhiên: “Nhưng tôi mới là chuột cơ mà.” Phía bên kia đáp: “Tôi cũng là chuột.”",
+   "en": "“Who are you?” asked the mouse. “I’m a mouse,” was the response. “But I'm a mouse.” “I’m a mouse too.”",
+   "img": "8021-3.webp"
+  },
+  {
+   "vi": "Con chuột thứ nhất cười phá lên. “Ha ha! Cậu mà là chuột á? Cậu có thể làm được gì nào?”",
+   "en": "The first mouse laughed. “Haha! What kind of a mouse are you? What can you do?”",
+   "img": "8021-4.webp"
+  },
+  {
+   "vi": "Chuột thứ nhất chạy vào bếp và mang ra một miếng bánh. “Hãy xem chuột làm được gì này! Một con chuột thật có thể ăn bánh. Còn cậu thì không!”",
+   "en": "The mouse ran to the kitchen and brought back some cake. “Look! This is what a mouse can do. A real mouse can eat cake. YOU can't.”",
+   "img": "8021-5.webp"
+  },
+  {
+   "vi": "Con chuột thứ hai liền đáp: “Chuột nhỏ ơi! Hãy xem này!” Nói rồi, con chuột thứ hai mở ra hình một chiếc bánh trên màn hình máy tính.",
+   "en": "“Little mouse, watch and learn,” responded the other mouse. She pulled up a picture of cake on the computer screen.",
+   "img": "8021-6.webp"
+  },
+  {
+   "vi": "Chuột thứ nhất vẫn không tin: “Nhưng cậu chẳng làm được những việc mà chuột thật làm được.”",
+   "en": "The first mouse was unconvinced. “You can’t do what a real mouse can do.”",
+   "img": "8021-7.webp"
+  },
+  {
+   "vi": "Rồi con chuột thứ nhất nhặt một chiếc bút chì trên bàn lên và bắt đầu gặm. “Hãy nhìn tôi làm gì với cái bút chì này. Chuột thật là phải làm được thế!”",
+   "en": "He picked up a pencil from the desk and chewed at it. “Look at what I did to this pencil. This is what a real mouse can do!”",
+   "img": "8021-8.webp"
+  },
+  {
+   "vi": "Con chuột thứ hai liền mở ra hình những khúc gỗ trên màn hình. “Tôi có thể làm được nhiều hơn thế. Nhìn đi!”",
+   "en": "The other mouse pulled up a picture of some logs onto the screen. “I can do more than that. Look!”",
+   "img": "8021-9.webp"
+  },
+  {
+   "vi": "Con chuột thứ nhất lại hỏi: “Thế cậu có nhảy được như tôi không nào?”",
+   "en": "“Well, can you dance like me?” asked the first mouse.",
+   "img": "8021-10.webp"
+  },
+  {
+   "vi": "Bỗng nhiên, một con mèo xuất hiện và kêu meo meo. Chuột thứ nhất kêu lên: “Ôi không, cứu tôi với!”",
+   "en": "Suddenly, the house cat appeared, hissing. “Oh no! Help!” cried the first mouse.",
+   "img": "8021-11.webp"
+  },
+  {
+   "vi": "Con chuột thứ nhất vừa chạy vừa khóc: “Hu hu! Tôi làm gì đây? Tôi làm gì đây?”",
+   "en": "“What do I do? What do I do?” the first mouse cried, running away.",
+   "img": "8021-12.webp"
+  },
+  {
+   "vi": "Con chuột thứ hai nhanh trí mở một đoạn phim có con chó đang sủa để doạ mèo. “Gâu! Gâu! Gâu!” Mèo sợ quá liền bỏ đi.",
+   "en": "The other mouse acted quickly, bringing up a video of a barking dog on the screen to scare the cat away. “Bow! Wow! Wow!”",
+   "img": "8021-13.webp"
+  },
+  {
+   "vi": "Chuột thứ nhất ôm chầm lấy con chuột thứ hai: “Cảm ơn cậu nhiều lắm. Chính cậu đã cứu tớ. Cậu đúng là một con chuột tốt giống tớ!”",
+   "en": "The first mouse gave the other mouse a hug. “Thank you! You saved my life. You’re a good mouse, just like me.”",
+   "img": "8021-14.webp"
+  }
+ ],
+ "credit": {
+  "title": "Hai con chuột",
+  "titleEn": "Two Mice",
+  "author": "Aruna Keerthi Gamage",
+  "artist": "Aruna Keerthi Gamage",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Rose Larsen",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2016",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/hai-con-chuot/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; rút gọn lời, đưa lời thoại vào ngoặc kép",
+  "suaEn": "pictures resized, blank pages removed; capitals removed, punctuation fixed"
+ }
+}

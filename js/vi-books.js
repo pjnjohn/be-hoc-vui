@@ -1,0 +1,105 @@
+'use strict';
+/* =========================================================
+   📗 SÁCH NHỎ THEO BÀI (bản 373, GC5c) – sách lớp 1 chỉ dùng âm, vần, dấu bé đã học tới bài đó, nên bé tự đọc được.
+   - VI_BOOKS: {id, bai, ic, vi, pages:[[hình, câu, nền?]], q:[câu hỏi, hình đúng, [hình khác]]}. tools/vi_check.mjs kiểm từng tiếng, độ dài câu (≤ 8 tiếng) và tỉ lệ ôn (≥ 25%).
+   - Nằm trong kệ 📖 Bé tự đọc (nút 📗 Theo bài). Mọi sách mở được; "Bài của con" chỉ là dấu nhỏ.
+   - Ba lượt: 🐻 nghe gấu đọc (nghỉ sau từng tiếng) → 👫 đọc cùng gấu (50 tiếng/phút) → 🙋 con tự đọc (máy im, chữ không sáng). Bỏ lượt nào cũng được. 👂 Luyện tiếng: nghe rồi chạm tiếng.
+   - viBook (KID_KEYS): {id:{n: số lần đọc xong lượt 3, o: số lần mở, last}}. Tiền tố CSS vbk-. Mọi lời: CHỜ DUYỆT.
+   ========================================================= */
+const VI_BOOKS = [
+  {id:'vb07', bai:7, ic:'🐄', vi:'Bò có cỏ', pages:[['🐄','Bà có bò.','garden'],['🐄 🌿','Bò có cỏ.','garden'],['🐂 🌿','Bê có cỏ.','garden'],['🐟','Cô có cá.'],['👵 👶','Bà bế bé.']], q:['Con gì có cỏ?','🐄',['🐟','🐔']]},
+  {id:'vb09', bai:9, ic:'⛵', vi:'Bố có đò', pages:[['⛵','Bố có đò.'],['⛵ 👨','Bố đỗ đò ở bờ.'],['👧','Bé ở bờ đê.','garden'],['👨 👧','Bố bế bé ở bờ đê.','garden'],['🦆','Bờ đê có cả cò.','garden']], q:['Bố có gì?','⛵',['🚗','🚲']]},
+  {id:'vb12', bai:12, ic:'🐐', vi:'Bờ hồ', pages:[['🐟 🐟','Hồ có cá.'],['👩 👧','Dì bế bé ở bờ hồ.','garden'],['🐐','Dê đi ở bờ hồ.','garden'],['🐐 🍃','Dê có lá đa.','garden'],['👧 👩','Bé đi bộ, dì đi bộ.','garden']], q:['Con gì có lá đa?','🐐',['🐟','🐱']]},
+  {id:'vb14', bai:14, ic:'🧺', vi:'Đi chợ', pages:[['👵 🧺','Bà đi chợ.'],['🐟','Chợ có cá, có đu đủ.'],[':khe','Bà có cả khế.'],['👶','Bé chờ bà.'],['👵 👶','Bà cho bé khế.']], q:['Bà đi đâu?','🧺',['🏫','🌊']]},
+  {id:'vb17', bai:17, ic:'🐔', vi:'Gà mẹ', pages:[['🐔 🏠','Mẹ có ổ gà.'],['🐔','Gà mẹ gõ mỏ, gõ mỏ.','garden'],['🐥 🐥 🐥','Ổ có ba gà bé.','garden'],['🍃 🐥','Có gió, gà bé kề mẹ.','garden'],['🐔 🐥','Gà mẹ che cho gà bé.','garden']], q:['Ai che cho gà bé?','🐔',['🐱','🐟']]},
+  {id:'vb19', bai:19, ic:'🏡', vi:'Nhà bà', pages:[['🏡','Nhà bà ở ngõ nhỏ.','garden'],['🌳','Ngõ có khế, có ghế đá.','garden'],['👵 👧','Bà kể, bé nghe.'],['🐃','Nghé đi ở bờ đê.','garden'],['🐃 👧','Nghé ngó bé.','garden']], q:['Con gì ngó bé?','🐃',['🐔','🐈']]},
+  {id:'vb22', bai:22, ic:'🐦', vi:'Tổ sẻ', pages:[['🐦 🌳','Sẻ có tổ ở kẽ lá.','garden'],['🌬️ 🌳','Gió to, tổ sẻ bị đổ.','garden'],['👨 🐦','Bố đỡ tổ sẻ.','garden'],['🌳','Bố để tổ ở chỗ cũ.','garden'],['🐦 🐦','Sẻ nhỏ đã có nhà.','garden']], q:['Ai đỡ tổ sẻ?','👨',['🐱','👶']]},
+  {id:'vb24', bai:24, ic:'🐢', vi:'Mưa trưa hè', pages:[['☁️ 🌧️','Trưa hè có mưa.'],['🦀 🌧️','Mưa to, cua bò ra.'],['🐢 🌧️','Rùa bò từ từ.','garden'],['🐰 🍃 🐢','Thỏ chia lá che cho rùa.','garden'],['🐰 🐢','Thỏ đưa rùa ra bờ hồ.','garden']], q:['Ai che lá cho rùa?','🐰',['🦀','🐔']]},
+  {id:'vb27', bai:27, ic:'🚗', vi:'Về quê', pages:[['🚗 👧','Nghỉ hè, bé về quê.'],['🚗 ⛴️','Xe của bố đi qua phà.'],['🏡 🌳','Quê bà có bờ đê, có hồ.','garden'],['👵','Bà ra ngõ chờ.','garden'],['👵 🍐','Bà cho bé quả lê.']], q:['Xe của bố đi qua cái gì?','⛴️',['🏫','🎡']]},
+  {id:'vb28', bai:28, ic:'👩‍⚕️', vi:'Cô y tá', pages:[['👧 🤧','Vy bị ho.'],['👩 👧','Mẹ đưa Vy đi y tế xã.'],['👩‍⚕️','Cô y tá khẽ dỗ Vy.'],['👧 😮','Vy há to, cô ngó kĩ.'],['👧 🏠','Vy nghỉ ở nhà, đã đỡ ho.']], q:['Ai khẽ dỗ Vy?','👩‍⚕️',['👮','👨‍🍳']]},
+  {id:'vb30', bai:30, on:true, ic:'🖍️', vi:'Bé Na vẽ', pages:[['👧 🖍️','Bé Na vẽ nhà bà.'],['🏡 🌳','Nhà có ngõ nhỏ, có khế.','garden'],['🐔 🐥','Na vẽ gà mẹ, gà bé.','garden'],['🐢','Na vẽ rùa bò ở bờ hồ.','garden'],['👩 👧','Mẹ chỉ, bà đó hả Na?'],['👵','Dạ, bà đó ạ!']], q:['Na vẽ con gì ở bờ hồ?','🐢',['🐘','🐰']]},
+  {id:'vb32', bai:32, ic:'🦆', vi:'Ngan bé', pages:[['🦆 🐥 🐥','Ngan mẹ có đàn con.','garden'],['🐥 🐥 🌿','Đàn con đi ăn cỏ non.','garden'],['🐥','Ngan bé ngủ ở bờ cỏ.','garden'],['🦆 🐐','Ngan mẹ nhờ bò, nhờ dê.','garden'],['🐐 🐥','Dê chỉ, ngan bé ở gần đó.','garden'],['🦆 🐥 🐥','Cả đàn đã đủ, mẹ hớn hở.','garden']], q:['Ai chỉ cho ngan mẹ?','🐐',['🐱','🐟']]},
+  {id:'vb34', bai:34, ic:'🌱', vi:'Mầm đỗ đen', pages:[['👵 👧','Bà cho Lan nắm đỗ đen.'],['👧 💧','Lan ủ đỗ ở khăn ẩm.'],['🌱','Đỗ đen nở ra mầm non.'],['🌱 🌱','Mầm lớn lên, có lá non.','garden'],['👧 🌱','Lan ra ngắm mầm non.','garden']], q:['Đỗ đen nở ra cái gì?','🌱',['🍎','🌻']]},
+  {id:'vb37', bai:37, ic:'🐦', vi:'Em và chim non', pages:[['👧 🏠','Sớm hè, em ra thềm.'],['🐦','Thềm nhà có chim non.'],['🐦 👧','Chim run, nằm im lìm.'],['👧 🐦','Em ủ ấm cho chim.'],['🍚 🐦','Em cho chim ăn cơm.'],['🐦 🌳','Chim đỡ, em thả về tổ.','garden']], q:['Em cho chim ăn gì?','🍚',['🍰','🍌']]},
+  {id:'vb39', bai:39, ic:'🌳', vi:'Cây ổi nhà bà', pages:[['🌳 👵','Nhà bà có cây ổi.','garden'],['👧 🌳','Mai hay ra thăm cây ổi.','garden'],['☀️ 🌳','Trời hè, cây ổi đầy trái.','garden'],['👧 🍐','Mai với tay hái ổi chín.','garden'],['👵 👧 🍐','Mai mời bà ăn ổi.'],['😋','Ôi, ổi chín thơm ghê!']], q:['Mai mời ai ăn ổi?','👵',['🐔','👮']]},
+  {id:'vb42', bai:42, ic:'🐱', vi:'Mèo Mun', pages:[['🐱','Mèo Mun hay nằm bên cửa.'],['🐱 🐟','Nó ngửi mùi cá kho.'],['🐱 🍽️','Mun leo lên bàn ăn.'],['👩 🐱','Mẹ bảo, chờ mẹ đã nào!'],['👩 🐟','Mẹ gỡ cá cho vào tô.'],['🐱 💤','Mun ăn no, chui vào gối.']], q:['Mèo Mun ngửi mùi gì?','🐟',['🌸','🍞']]},
+  {id:'vb44', bai:44, ic:'🐃', vi:'Trâu của cậu Sáu', pages:[['🐃','Nhà cậu Sáu có trâu.','garden'],['🐃 👨','Trâu kéo cày sau nhà.','garden'],['🐦 🐃','Sáo nhỏ đậu trên đầu trâu.','garden'],['🌿 🐃','Trâu nghỉ, nhai cỏ non.','garden'],['☁️','Trời dịu, cậu đưa trâu về.','garden']], q:['Con gì đậu trên đầu trâu?','🐦',['🐱','🐸']]},
+  {id:'vb45', bai:45, on:true, ic:'🐘', vi:'Đi sở thú', pages:[['👨 👩 👧','Nghỉ hè, cả nhà đi sở thú.'],['🐒 🌳','Khỉ leo cây, hái quả.','garden'],['🐘','Voi có vòi, tai to ghê.','garden'],['🐻','Gấu nâu ngồi im lìm.','garden'],['🦊 🌿','Cáo chui vào bụi cây.','garden'],['👧 👋','Bé vẫy tay chào sở thú.']], q:['Con gì có vòi?','🐘',['🐻','🦊']]},
+  {id:'vb47', bai:47, ic:'🐌', vi:'Ốc nhỏ lên dốc', pages:[['🐌 ⛰️','Ốc nhỏ bò lên dốc.','garden'],['🐸 🐌','Cóc nhảy qua, hỏi thăm ốc.','garden'],['🐌 ☁️','Tớ lên ngắm mây, ốc nói.','garden'],['☀️ 🐌','Dốc cao, ốc cứ bò.','garden'],['🐌 💤','Mỏi thì ốc nghỉ, rồi đi.','garden'],['☁️ 🐌','Ốc lên tới nơi, ngắm mây bạc.']], q:['Ai hỏi thăm ốc?','🐸',['🐔','🐱']]},
+  {id:'vb49', bai:49, ic:'🌽', vi:'Đạt gieo ngô', pages:[['👦 🌽','Bố cho Đạt ba hạt ngô.'],['👦 🌱','Đạt xới đất, vùi hạt ngô.','garden'],['🌧️','Trời mưa, đất mát.','garden'],['🌱 🌱','Ngô mọc mầm, ra lá.','garden'],['🌽 👦','Cây ngô cao hơn Đạt.','garden'],['🌽 😋','Hạt ngô bé tí, ngọt lắm!']], q:['Đạt vùi hạt gì?','🌽',['🍎','🍓']]},
+  {id:'vb52', bai:52, ic:'🦆', vi:'Vịt út', pages:[['🦆 🐥 🐥','Đàn vịt đi ra ao.','garden'],['🐥','Vịt út đi sau rốt.','garden'],['🐥 🌳','Vịt út mải ngắm cây mít.','garden'],['🐥 ❗','Nó kêu to, mẹ ơi, mẹ ơi!','garden'],['🦆','Vịt mẹ quay lại, cạc cạc.','garden'],['🦆 🐥','Vịt út sà vào, hết sợ.','garden']], q:['Ai quay lại với vịt út?','🦆',['🐄','🐈']]},
+  {id:'vb54', bai:54, ic:'📦', vi:'Hộp của lớp em', pages:[['📦','Lớp em có hộp giấy to.'],['👦 ✈️','Bạn Hợp gấp tàu bay.'],['👧 🐟','Em gấp cá, gấp thỏ.'],['📦 🐟 ✈️','Tất cả cho vào hộp.'],['☀️ 📦','Nắp hộp có vẽ mặt trời.'],['👧 📦 👶','Lớp em góp hộp cho bé nhỏ.']], q:['Bạn Hợp gấp gì?','✈️',['🏠','🌸']]},
+  {id:'vb57', bai:57, ic:'🍲', vi:'Bếp nhà em', pages:[['👩 🍲','Mẹ nấu canh ở bếp.'],['👦 🥬','Minh giúp mẹ nhặt rau.'],['👨 🍽️','Anh Thịnh xếp bát, xếp đĩa.'],['🔥 👩','Mẹ nhắc, bếp đỏ, chớ sờ!'],['🍚 🍲','Cơm canh đã dọn, cả nhà ăn.'],['🏠','Bếp nhà em rất ấm.']], q:['Minh giúp mẹ nhặt gì?','🥬',['🍎','🧸']]},
+  {id:'vb59', bai:59, ic:'🐸', vi:'Ếch hát đêm trăng', pages:[['🌙','Đêm hè, trăng sáng.','night'],['🐸 🍃','Ếch xanh nhảy lên lá to.','night'],['🐸 🎵','Ếch hát, gõ nhịp lách tách.','night'],['🦉','Cú ngồi im, thích nghe ếch.','night'],['🌙 🏡','Trăng lên cao, cả làng ngủ.','night']], q:['Ai hát đêm trăng?','🐸',['🐟','🐔']]},
+  {id:'vb62', bai:62, ic:'🐝', vi:'Đàn ong của ông', pages:[['👴 🐝','Ông em có đàn ong.','garden'],['🐝 🐝','Ong bay khắp cánh đồng.','garden'],['🐝 🌹','Ong đậu trên bông hồng.','garden'],['🐝 🍯','Ong làm việc cả ngày.','garden'],['👴 🍯','Ông đeo khăn, lấy mật ong.','garden'],['👧 🐝','Em đứng xa, không nghịch ong.','garden']], q:['Ong đậu trên cái gì?','🌹',['🚗','📚']]},
+  {id:'vb64', bai:64, ic:':dieu', vi:'Chiếc diều', pages:[['☀️ 🌬️','Chiều hè, gió nhẹ.','garden'],['👨 :dieu 👦','Bố và Việt làm diều.'],[':dieu ☁️','Diều bay cao, nghiêng cánh.'],['👦 :dieu','Việt kéo dây, hát líu lo.','garden'],['🎶 ☁️','Tiếng sáo diều vi vu.'],['👦 💛','Việt yêu chiếc diều của bố.']], q:['Ai làm diều với Việt?','👨',['👵','🐻']]},
+  {id:'vb65', bai:65, on:true, ic:'🌸', vi:'Tết ở quê', pages:[['🚗 🏡','Tết đến, cả nhà về quê.'],['👴 👵','Ông gói bánh, bà xếp lá.'],['🔥 🍲','Bếp đỏ lửa, bánh chín thơm.'],['🌸','Cành đào nở bông hồng nhạt.'],['👧 👴 👵','Em chúc ông bà vui vẻ.'],['🎆','Đêm giao thừa, cả nhà thức.','night']], q:['Cành gì nở bông hồng nhạt?','🌸',['🌽','🌵']]},
+  {id:'vb67', bai:67, ic:'🌊', vi:'Ra biển', pages:[['🚗 🌊','Cuối hè, cả nhà ra biển.','sea'],['⛵','Cánh buồm trắng ở rất xa.','sea'],['🌊 😮','Biển mặn lắm!','sea'],['👧 🐚','Em và bố nhặt vỏ ốc.','sea'],['👧 🌊','Em buộc áo phao thật chặt.','sea'],['🍌 👧','Em ăn chuối, nghe sóng vỗ.','sea']], q:['Em và bố nhặt gì?','🐚',['🍎','🍄']]},
+  {id:'vb69', bai:69, ic:'🦌', vi:'Hươu con', pages:[['🦌 🌳','Hươu con sống ở rừng già.','garden'],['🦌 💧','Hươu khát, đi xuống suối.','garden'],['🦌 😋','Hươu uống no, đứng ngắm suối.','garden'],['🐒 🍌','Khỉ thả chuối xuống mời hươu.','garden'],['🦌 🐒','Hươu cười, cảm ơn khỉ.','garden'],['🌙','Tối muộn, hươu về với mẹ.','night']], q:['Ai mời hươu ăn chuối?','🐒',['🐘','🐰']]},
+  {id:'vb72', bai:72, ic:'💧', vi:'Nước mưa', pages:[['🌧️','Mưa rơi, sân ướt hết.'],['🌧️ 💧','Nước mưa chảy xuống bể.'],['👧 🌿','Em lấy nước tưới mướp.','garden'],['🌼','Mướp nở bông vàng tươi.','garden'],['🦋 🌼','Bướm bay đến bên mướp.','garden'],['🚰 👧','Em tắt vòi, không phí nước.']], q:['Con gì bay đến bên mướp?','🦋',['🐟','🐢']]},
+  {id:'vb74', bai:74, ic:'🌷', vi:'Vườn nhà Hoa', pages:[['👧 🌷','Vườn nhà Hoa có nhiều hoa.','garden'],['🌹 🌼','Hoa hồng đỏ, hoa cúc vàng.','garden'],['🐦 🎵','Chim chích choè hót vang.','garden'],['💧 🍃','Giọt sương tròn xoe trên lá.','garden'],['👧 🌷','Hoa tưới vườn, không bẻ cành.','garden']], q:['Con gì hót vang?','🐦',['🐟','🐢']]},
+  {id:'vb77', bai:77, ic:'🍠', vi:'Khoai bà ngoại', pages:[['👵 🌱','Bà ngoại trồng khoai.','garden'],['☀️ 🍃','Nắng lên, lá khoai xanh tốt.','garden'],['👧 👦 🍠','Em và anh Toàn đào khoai.','garden'],['👵 🍲','Bà luộc khoai, thơm khắp nhà.'],['👩 🍠','Bà cho cô Huệ củ to.'],['😋 🍠','Khoai bùi, cả nhà ăn ngon.']], q:['Ai trồng khoai?','👵',['👮','🐰']]},
+  {id:'vb79', bai:79, ic:'🌙', vi:'Ông kể chuyện', pages:[['🌙','Đêm xuân, trời trong.','night'],['🌙 ⛵','Trăng khuyết như con thuyền.','night'],['👴 👦','Ông kể chuyện chú Cuội.','night'],['👦 👀','Luân nghe, mắt tròn xoe.','night'],['👦 👴','Chuyện hết, Luân xin nghe nữa.','night']], q:['Ai kể chuyện cho Luân?','👴',['👧','🐻']]},
+  {id:'vb80', bai:80, on:true, ic:'🚦', vi:'Khuê đi học', pages:[['🌞 👧','Buổi sáng, Khuê đi học.'],['👩 👧','Mẹ nắm tay Khuê đi bên phải.'],['🚦 ✋','Đèn đỏ, cả hai đứng chờ.'],['🚦 🚶','Đèn xanh, hai mẹ con đi qua.'],['🛵 👧','Hôm nào đi xe, Khuê đội mũ.'],['🏫 👋','Đến lớp, Khuê chào mẹ.']], q:['Đèn đỏ thì Khuê làm gì?','✋',['🏃','⚽']]}
+];
+/* hình tự vẽ cho thứ emoji không có (hoặc iPad cũ không hiện): ghi ':tên' ở chỗ hình */
+const VB_SVG = {
+  ':khe':'<svg viewBox="0 0 64 64" width="1em" height="1em" aria-hidden="true"><path d="M32 8c-3-4-8-5-12-4 2 4 6 6 11 6z" fill="#6fae3c"/><g stroke="#a97b12" stroke-width="2.5" stroke-linejoin="round"><path d="M32 9C16 12 8 24 9 36c1 9 8 16 14 21 4-4 7-9 9-15z" fill="#f2c12e"/><path d="M32 9c16 3 24 15 23 27-1 9-8 16-14 21-4-4-7-9-9-15z" fill="#e9b01f"/><path d="M32 9c-7 8-10 18-9 28 1 9 5 17 9 23 4-6 8-14 9-23 1-10-2-20-9-28z" fill="#ffd95a"/></g><path d="M32 14v40" stroke="#fff3b8" stroke-width="2.5" stroke-linecap="round"/></svg>',
+  ':dieu':'<svg viewBox="0 0 64 64" width="1em" height="1em" aria-hidden="true"><path d="M38 41c-8 4-4 10-12 13-5 2-9 0-13 7" fill="none" stroke="#7a5a3a" stroke-width="2.5" stroke-linecap="round"/><path d="M23 50l-7-2 3 8zM23 50l6 5-1-9z" fill="#42a5f5"/><path d="M41 3L23 20h15z" fill="#ef5350"/><path d="M41 3l18 17H38z" fill="#ffca28"/><path d="M23 20h15v21z" fill="#66bb6a"/><path d="M38 20h21L38 41z" fill="#42a5f5"/><path d="M41 3l18 17-21 21-15-21z" fill="none" stroke="#37474f" stroke-width="2.2" stroke-linejoin="round"/></svg>'};
+const vbPic = e => VB_SVG[e] || e;
+const VB_PASS = [['🐻','Nghe gấu đọc','Listen to Bear'], ['👫','Đọc cùng gấu','Read with Bear'], ['🙋','Con tự đọc','I read']];
+const VB_TONE = {'huyền':'huyền', 'sắc':'sắc', 'hỏi':'hỏi', 'ngã':'ngã', 'nặng':'nặng'};
+const ViBook = {
+  GAP:1300, BEAT:1200, END:2500,
+  get(id){ const o=store.get('viBook', {}), x=o && typeof o==='object' ? o[id] : null; return x && typeof x==='object' ? {n:x.n|0, o:x.o|0, last:x.last||''} : {n:0, o:0, last:''}; },
+  put(id, x){ const o=store.get('viBook', {}), a=o && typeof o==='object' && !Array.isArray(o) ? o : {}; a[id]=x; store.set('viBook', a); },
+  list(){ return VI_BOOKS; },
+  /* sách hợp với bài bé đang học: sách đầu tiên của bài đó trở đi */
+  cur(){ const b=viBaiCur(); return (VI_BOOKS.find(x=>x.bai>=b) || VI_BOOKS[VI_BOOKS.length-1]).id; },
+  read3(){ return VI_BOOKS.filter(b=>this.get(b.id).n>0); },
+  /* cách ghép của một tiếng: "c – o – hỏi" */
+  parts(w){ const P=viParse(w); return [P.on, P.van, VB_TONE[P.tone]].filter(Boolean).join(' – '); },
+  fill(grid, open){ const cur=this.cur(); VI_BOOKS.forEach(b=>{ const w=el('div','rsf-book'), me=this.get(b.id), c=el('button','scard rsf-cover vbk-cover'+(b.id===cur ? ' mine' : ''), `<span class="sic">${vbPic(b.ic)}</span><span class="sn">${b.vi}</span><span class="rsf-lv">${b.on ? '🔁 ' : ''}Bài ${b.bai}${me.n ? ' ✓' : ''}</span>${b.id===cur ? '<span class="vbk-me">📌 Bài của con</span>' : ''}`);
+      c.dataset.id=b.id; c.onclick=()=>{ sfx.tap(); open(b); }; w.appendChild(c); grid.appendChild(w); });
+    const m=grid.querySelector('.mine'); if(m) requestAnimationFrame(()=>{ let s=grid.parentElement; while(s && !(s.scrollHeight>s.clientHeight+4 && /auto|scroll/.test(getComputedStyle(s).overflowY))) s=s.parentElement; if(s) s.scrollTop=Math.max(0, m.getBoundingClientRect().top-s.getBoundingClientRect().top+s.scrollTop-90); }); },
+  /* đọc sách; back() về kệ */
+  read(root, b, back){
+    const me=this.get(b.id); me.o++; this.put(b.id, me); Music.hush('vibook');
+    let pass=0, i=0, gen=0, alive=true, timer=0; root.innerHTML='';
+    const box=el('div','rsf-read vbk'), tabs=el('div','vbk-pass'), scene=el('div','sscene rsf-scene'), text=el('div','rsf-text vbk-text'), bar=el('div','sbar rsf-bar'), num=el('span','snum'), P=b.pages;
+    const wait=ms=>new Promise(r=>setTimeout(r, ms)), halt=()=>{ gen++; clearTimeout(timer); stopSpeech(); if(KidRec.rec) KidRec.stop(); box.querySelectorAll('.now').forEach(x=>x.classList.remove('now')); }, ok=g=>alive && g===gen && box.isConnected;
+    const leave=()=>{ halt(); alive=false; Music.unhush('vibook'); back(); };
+    const B=(t,l,f)=>{ const x=el('button','pbtn',t); x.setAttribute('aria-label',l); x.onclick=f; bar.appendChild(x); return x; };
+    B('📚','Về kệ sách',leave); const pv=B('◀','Trang trước',()=>go(-1)); bar.appendChild(num); const nx=B('▶','Trang sau',()=>go(1)); nx.classList.add('rsf-next');
+    const rec=B('🎤','Thu giọng con đọc',async()=>{ if(KidRec.rec){ KidRec.stop(); return; } halt(); const pg=i; rec.classList.add('rec'); rec.textContent='⏹'; const st=await KidRec.start(b.id, pg, ()=>{ rec.classList.remove('rec'); rec.textContent='🎤'; if(alive && pg===i) ear.hidden=!KidRec.url(b.id, i); }); if(!st){ rec.classList.remove('rec'); rec.textContent='🎤'; rec.hidden=true; } }), ear=B('🎧','Nghe lại giọng con',()=>{ halt(); KidRec.play(b.id, i); });
+    const T=[...VB_PASS.map((p,k)=>[p[0]+' '+p[1], ()=>start(k)]), ['👂 Luyện tiếng', ()=>drill()]].map(([t,f],k)=>{ const x=el('button','vbk-tab',t); x.onclick=()=>{ sfx.tap(); f(); }; tabs.appendChild(x); return x; });
+    const mark=k=>T.forEach((x,j)=>{ x.classList.toggle('on', j===k); x.setAttribute('aria-pressed', String(j===k)); });
+    const reader=on=>{ scene.hidden=text.hidden=bar.hidden=!on; box.querySelectorAll('.vbk-card').forEach(x=>x.remove()); };
+    const words=()=>[...text.querySelectorAll('.rsf-w')];
+    /* gấu đọc cả trang; hết trang thì tự sang trang sau */
+    const run=async()=>{ halt(); const g=gen; if(pass===2) return; await wait(500);
+      for(const w of words()){ if(!ok(g)) return; words().forEach(x=>x.classList.toggle('now', x===w)); const t=say(w.dataset.w); if(pass===0){ await t; await wait(this.GAP); } else await Promise.all([t, wait(this.BEAT)]); }
+      if(!ok(g)) return; words().forEach(x=>x.classList.remove('now')); await wait(900); if(ok(g)) go(1); };
+    const show=()=>{ const [pics, line, bg]=P[i], E=pics.split(' '); ReadSelf.scene(scene, {bg:bg||'sky', pic:E.map((e,k)=>[vbPic(e), E.length===1 ? 50 : E.length===2 ? 32+k*36 : 22+k*28, 54, E.length===1 ? 3 : E.length===2 ? 2.5 : 2])});
+      text.innerHTML=''; const r=el('p','rsf-s'), h=el('button','rsf-say','🔊'), w=el('span','rsf-line'), how=el('div','vbk-how'); how.setAttribute('role','status'); h.setAttribute('aria-label','Đọc câu này');
+      h.onclick=()=>{ if(pass<2) return run(); halt(); say(line); };
+      line.split(' ').forEach((x,j)=>{ if(j) w.append(' '); const a=el('span','rsf-w',x); a.dataset.w=x.replace(/[.,!?]/g,''); a.onclick=async()=>{ halt(); const g=gen; a.classList.add('now'); how.innerHTML=`${this.parts(a.dataset.w)} → <b>${a.dataset.w.toLowerCase()}</b>`; Learn.force=true; try{ await say(a.dataset.w); } finally{ Learn.force=false; } if(ok(g)) a.classList.remove('now'); }; w.appendChild(a); });
+      r.append(h, w); text.append(r, how); num.textContent=(i+1)+' / '+P.length; pv.disabled=i===0; const mic=pass===2 && KidRec.can(); rec.hidden=!mic; ear.hidden=!(mic && KidRec.url(b.id, i)); run(); };
+    const go=d=>{ if(text.hidden) return; halt(); if(i+d<0) return; if(i+d>=P.length) return pass===2 ? ask() : next(); i+=d; show(); };
+    const start=k=>{ halt(); pass=k; i=0; mark(k); reader(true); show(); };
+    /* thẻ giữa hai lượt: tự đi tiếp sau 2,5 giây, bé chạm vào thẻ thì dừng */
+    const card=(html, btns, auto)=>{ halt(); reader(false); const c=el('div','vbk-card', html), row=el('div','rsf-row'); btns.forEach(([t,f])=>{ const x=el('button','btn',t); x.onclick=()=>{ sfx.tap(); f(); }; row.appendChild(x); }); c.appendChild(row); box.appendChild(c); if(auto){ timer=setTimeout(()=>{ if(alive && c.isConnected) auto(); }, this.END); c.addEventListener('pointerdown', ()=>clearTimeout(timer)); } return c; };
+    const next=()=>{ const k=pass+1; card(`<div class="vbk-big">${VB_PASS[k][0]}</div><div class="ask">${k===1 ? 'Giờ mình cùng đọc nhé!' : 'Giờ con đọc cho gấu nghe nhé!'}</div>`, [[VB_PASS[k][0]+' '+VB_PASS[k][1], ()=>start(k)]], ()=>start(k)); say(k===1 ? 'Giờ mình cùng đọc nhé!' : 'Giờ con đọc cho gấu nghe nhé!'); };
+    const ask=()=>{ const m=this.get(b.id); m.n++; m.last=todayKey(); this.put(b.id, m); if(typeof markToday==='function') markToday('stories');
+      const c=card(`<div class="ask">${b.q[0]}</div>`, []), g=el('div','vbk-opts'); shuffle([b.q[1], ...b.q[2]]).forEach(e=>{ const x=el('button','vbk-opt',vbPic(e)); x.dataset.ok=e===b.q[1] ? 1 : ''; x.onclick=()=>{ if(e===b.q[1]){ x.classList.add('ok'); sfx.good(); afterSay('Đúng rồi!', end); } else { x.classList.add('out'); x.disabled=true; sfx.tap(); say(['Mình nghĩ lại nhé.', b.q[0]]); } }; g.appendChild(x); }); c.appendChild(g); say(b.q[0]); };
+    const end=()=>{ if(!alive) return; card(`<div class="vbk-big">${vbPic(b.ic)}</div><div class="ask">Con đọc xong “${b.vi}” rồi!</div>`, [['🔁 Đọc lại', ()=>start(2)], ['📚 Kệ sách', leave]], leave); say('Con đọc xong sách rồi!'); };
+    /* 👂 nghe rồi chạm tiếng trong sách, 5 lượt */
+    const drill=()=>{ mark(3); const W=[...new Set(P.flatMap(p=>p[1].toLowerCase().replace(/[.,!?]/g,'').split(' ')))]; let L=shuffle(W.slice()).slice(0,5), k=0;
+      const one=()=>{ if(k>=L.length) return start(0); const w=L[k], c=card('<div class="ask">Con nghe rồi chạm vào tiếng đó nhé!</div>', []), g=el('div','vbk-opts'), h=el('button','rsf-say vbk-ear','🔊'); h.setAttribute('aria-label','Nghe lại'); h.onclick=()=>say(w);
+        shuffle([w, ...shuffle(W.filter(x=>x!==w)).slice(0,2)]).forEach(x=>{ const n=el('button','vbk-opt txt',x); n.dataset.ok=x===w ? 1 : ''; n.onclick=()=>{ if(n.__d) return; if(x===w){ n.__d=1; n.classList.add('ok'); sfx.good(); k++; const g0=gen; setTimeout(()=>{ if(ok(g0)) one(); }, 900); } else { n.classList.add('out'); n.disabled=true; sfx.tap(); say(w); } }; g.appendChild(n); });
+        c.append(h, g); say(k ? w : ['Con nghe rồi chạm nhé!', w]); }; one(); };
+    ReadSelf.swipe(box, text, go); ReadSelf.fit(root, scene, box);
+    box.append(tabs, scene, text, bar); root.appendChild(box); box.__vbk={go, start, drill, at:()=>i, pass:()=>pass};
+    if(me.o>3 && !me.n) drill(); else start(0);   // mở ba lần mà chưa đọc tới lượt 3: luyện tiếng trong sách trước
+  }
+};

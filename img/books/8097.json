@@ -1,0 +1,68 @@
+{
+ "id": "g8097",
+ "vi": "Tất cả chúng mình",
+ "en": "Can Duck Jump?",
+ "seed": 1,
+ "ic": "🦆",
+ "pack": 1,
+ "cover": "8097-0.webp",
+ "pages": [
+  {
+   "vi": "Bạn vịt biết bơi nhưng không biết nhảy.",
+   "en": "Duck can swim, but it cannot jump.",
+   "img": "8097-1.webp"
+  },
+  {
+   "vi": "Bạn ếch biết nhảy nhưng lại chẳng thể bay.",
+   "en": "Frog can jump, but it cannot fly.",
+   "img": "8097-2.webp"
+  },
+  {
+   "vi": "Bạn bướm biết bay nhưng chẳng thể chạy.",
+   "en": "Butterfly can fly, but it cannot run.",
+   "img": "8097-3.webp"
+  },
+  {
+   "vi": "Bạn ngựa biết chạy nhưng lại không biết trườn.",
+   "en": "Horse can run, but it cannot slither.",
+   "img": "8097-4.webp"
+  },
+  {
+   "vi": "Bạn rắn biết trườn nhưng lại không thể đi.",
+   "en": "Snake can slither, but it cannot walk.",
+   "img": "8097-5.webp"
+  },
+  {
+   "vi": "Bạn gà biết đi nhưng chẳng thể bò.",
+   "en": "Chicken can walk, but it cannot crawl.",
+   "img": "8097-6.webp"
+  },
+  {
+   "vi": "Em bé biết bò nhưng chẳng thể bơi.",
+   "en": "Baby can crawl, but it cannot swim.",
+   "img": "8097-7.webp"
+  },
+  {
+   "vi": "Tất cả chúng mình biết bơi, nhảy, bay, chạy, trườn, đi và bò.",
+   "en": "Between them all, these animals can swim, jump, fly, run, slither, walk, and crawl.",
+   "img": "8097-8.webp"
+  }
+ ],
+ "credit": {
+  "title": "Tất cả chúng mình",
+  "titleEn": "Can Duck Jump?",
+  "author": "Komar Rien Komar Cheh",
+  "artist": "Ty Sovan Panha",
+  "trans": "Nguyễn Kim Dung",
+  "by": "",
+  "enTrans": "",
+  "pub": "The Asia Foundation",
+  "via": "Let's Read",
+  "year": "2019",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/tat-ca-chung-minh/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa dấu câu",
+  "suaEn": "pictures resized, blank pages removed"
+ }
+}

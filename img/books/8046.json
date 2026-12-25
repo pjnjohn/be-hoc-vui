@@ -1,0 +1,88 @@
+{
+ "id": "g8046",
+ "vi": "Loài vật ăn gì nhỉ?",
+ "en": "Everyone Eats",
+ "seed": 1,
+ "ic": "🌽",
+ "pack": 2,
+ "cover": "8046-0.webp",
+ "pages": [
+  {
+   "vi": "Đây là bò.",
+   "en": "This is a cow.",
+   "img": "8046-1.webp"
+  },
+  {
+   "vi": "Bò ăn cỏ.",
+   "en": "The cow eats grass.",
+   "img": "8046-2.webp"
+  },
+  {
+   "vi": "Đây là gà.",
+   "en": "This is a chicken.",
+   "img": "8046-3.webp"
+  },
+  {
+   "vi": "Gà ăn những hạt ngô.",
+   "en": "The chicken eats corn.",
+   "img": "8046-4.webp"
+  },
+  {
+   "vi": "Đây là ngựa.",
+   "en": "This is a horse.",
+   "img": "8046-5.webp"
+  },
+  {
+   "vi": "Ngựa ăn thân cây chuối.",
+   "en": "The horse eats a banana tree.",
+   "img": "8046-6.webp"
+  },
+  {
+   "vi": "Đây là voi.",
+   "en": "This is an elephant.",
+   "img": "8046-7.webp"
+  },
+  {
+   "vi": "Voi ăn mía.",
+   "en": "The elephant eats sugarcane.",
+   "img": "8046-8.webp"
+  },
+  {
+   "vi": "Còn đây là sư tử.",
+   "en": "This is a lion.",
+   "img": "8046-9.webp"
+  },
+  {
+   "vi": "Sư tử ăn thịt.",
+   "en": "The lion eats raw meat.",
+   "img": "8046-10.webp"
+  },
+  {
+   "vi": "Tất cả những con vật này đều cần ăn để sống.",
+   "en": "All these animals eat to live.",
+   "img": "8046-11.webp"
+  },
+  {
+   "vi": "Nhưng thức ăn của sư tử lại khác. Sư tử ăn thịt, còn các con vật kia thì ăn cây cỏ.",
+   "en": "But the lion’s food is different. The lion eats meat while the other animals eat plants.",
+   "img": "8046-12.webp"
+  }
+ ],
+ "credit": {
+  "title": "Loài vật ăn gì nhỉ?",
+  "titleEn": "Everyone Eats",
+  "author": "Komar Rien Komar Cheh",
+  "artist": "Chhoun Sambath",
+  "trans": "Hạnh Linh Trịnh, Nhi Nguyễn, Meirin Kanzaki",
+  "by": "",
+  "enTrans": "",
+  "pub": "The Asia Foundation",
+  "via": "Let's Read",
+  "year": "2019",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/loai-vat-an-gi-nhi/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; bỏ chữ in hoa ở tên con vật; lời tiếng Anh lấy từ bản StoryWeaver",
+  "suaEn": "pictures resized, blank pages removed; capitals removed; English text from the StoryWeaver edition"
+ }
+}

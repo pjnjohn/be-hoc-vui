@@ -1,0 +1,5 @@
+robot.glb - "Robot Expressive"
+Tác giả: Tomás Laulhé (Quaternius / Don McCurdy hậu kỳ)
+Giấy phép: CC0 1.0 (phạm vi công cộng)
+Nguồn: three.js examples, examples/models/gltf/RobotExpressive/RobotExpressive.glb (r170)
+Đây là mô hình thử; sẽ thay bằng mô hình chủ dự án tạo.

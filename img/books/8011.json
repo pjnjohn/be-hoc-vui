@@ -1,0 +1,103 @@
+{
+ "id": "g8011",
+ "vi": "Con mèo và những khối hình",
+ "en": "Cube Cat, Cone Cat",
+ "seed": 3,
+ "ic": "🔺",
+ "pack": 1,
+ "cover": "8011-0.webp",
+ "pages": [
+  {
+   "vi": "Mèo ở trên mái nhà hình tam giác.",
+   "en": "A cat on a triangle roof.",
+   "img": "8011-1.webp"
+  },
+  {
+   "vi": "Mèo ở trong khung cửa sổ hình chữ nhật.",
+   "en": "A cat in a rectangle window.",
+   "img": "8011-2.webp"
+  },
+  {
+   "vi": "Mèo đang run lẩy bẩy với viên đá lạnh hình lập phương trên đầu. Meo… meo… Hừ… hừ…",
+   "en": "An ice cube on a shivering cat. Meow, brrr, brrr!",
+   "img": "8011-3.webp"
+  },
+  {
+   "vi": "Mèo chơi với chiếc diều hình thoi.",
+   "en": "A cat with a rhombus kite.",
+   "img": "8011-4.webp"
+  },
+  {
+   "vi": "Mèo chơi với bàn cờ hình vuông.",
+   "en": "A cat on a square board.",
+   "img": "8011-5.webp"
+  },
+  {
+   "vi": "Meo… meo… Roạc… roạc… Mèo vui đùa với một khúc cây hình trụ.",
+   "en": "Meow, scratch, scratch! A tree trunk cylinder for a happy cat.",
+   "img": "8011-6.webp"
+  },
+  {
+   "vi": "Mèo cuộn mình trên tấm đệm hình tròn.",
+   "en": "A cat on a circle mat.",
+   "img": "8011-7.webp"
+  },
+  {
+   "vi": "Mèo soi mình trong tấm gương hình bầu dục.",
+   "en": "A cat in an oval mirror.",
+   "img": "8011-8.webp"
+  },
+  {
+   "vi": "Meo… meo… Tóp… tép… Một cây kem hình nón cho chú mèo đáng yêu.",
+   "en": "Meow, slurp, slurp! An ice cream cone for a sunny cat.",
+   "img": "8011-9.webp"
+  },
+  {
+   "vi": "Mèo tiến gần đến tổ ong hình lục giác.",
+   "en": "A cat near a hexagon honeycomb.",
+   "img": "8011-10.webp"
+  },
+  {
+   "vi": "Mèo trên vầng trăng hình lưỡi liềm.",
+   "en": "A cat on a crescent moon.",
+   "img": "8011-11.webp"
+  },
+  {
+   "vi": "Một chiếc bánh gối hình chóp cho chú mèo đói bụng. Meo… meo… Rụm… rụm… Măm… măm…",
+   "en": "A samosa pyramid for a hungry cat. Meow, crunch, munch!",
+   "img": "8011-12.webp"
+  },
+  {
+   "vi": "Số một là hình tam giác, số hai là hình vuông, số ba là hình chữ nhật, số bốn là hình bầu dục, số năm là hình tròn.",
+   "en": "One is a triangle, two is a square, three is a rectangle, four is an oval, five is a circle.",
+   "img": "8011-13.webp"
+  },
+  {
+   "vi": "Số một là hình lập phương, số hai là hình trụ, số ba là hình nón, số bốn là hình chóp, số năm là hình cầu.",
+   "en": "One is a cube, two is a cylinder, three is a cone, four is a pyramid, five is a sphere.",
+   "img": "8011-14.webp"
+  },
+  {
+   "vi": "Các bạn hãy nhìn xung quanh và tìm thêm những khối hình, và cả những chú mèo nữa nhé!",
+   "en": "Can you look around and find any more shapes and cats?",
+   "img": "8011-15.webp"
+  }
+ ],
+ "credit": {
+  "title": "Con mèo và những khối hình",
+  "titleEn": "Cube Cat, Cone Cat",
+  "author": "Praba Ram, Sheela Preuitt",
+  "artist": "Rajiv Eipe",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "",
+  "pub": "Pratham Books",
+  "via": "StoryWeaver",
+  "year": "2016",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/con-meo-va-nhung-khoi-hinh/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; bỏ chữ in hoa, nối thành câu, sửa dấu câu",
+  "suaEn": "pictures resized, blank pages removed; capitals removed, words joined into sentences"
+ }
+}

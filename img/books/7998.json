@@ -1,0 +1,88 @@
+{
+ "id": "g7998",
+ "vi": "Chiếc bánh to",
+ "en": "One Big Cake",
+ "seed": 1,
+ "ic": "🍰",
+ "pack": 1,
+ "cover": "7998-0.webp",
+ "pages": [
+  {
+   "vi": "Đom Đom có một chiếc bánh rất to.",
+   "en": "Dom Dom has one big cake.",
+   "img": "7998-1.webp"
+  },
+  {
+   "vi": "Đom Đom cắt bánh thành tám miếng.",
+   "en": "Dom Dom cuts the cake into eight pieces.",
+   "img": "7998-2.webp"
+  },
+  {
+   "vi": "Một miếng dành cho bà.",
+   "en": "One piece is for Grandma.",
+   "img": "7998-3.webp"
+  },
+  {
+   "vi": "Một miếng dành cho ông.",
+   "en": "One piece is for Grandpa.",
+   "img": "7998-4.webp"
+  },
+  {
+   "vi": "Một miếng dành cho mẹ.",
+   "en": "One piece is for Mom.",
+   "img": "7998-5.webp"
+  },
+  {
+   "vi": "Một miếng dành cho bố.",
+   "en": "One piece is for Dad.",
+   "img": "7998-6.webp"
+  },
+  {
+   "vi": "Một miếng dành cho cô.",
+   "en": "One piece is for Auntie.",
+   "img": "7998-7.webp"
+  },
+  {
+   "vi": "Một miếng dành cho chú.",
+   "en": "One piece is for Uncle.",
+   "img": "7998-8.webp"
+  },
+  {
+   "vi": "Một miếng dành cho chị gái.",
+   "en": "One piece is for Sister.",
+   "img": "7998-9.webp"
+  },
+  {
+   "vi": "Một miếng dành cho Đom Đom.",
+   "en": "One piece is for Dom Dom.",
+   "img": "7998-10.webp"
+  },
+  {
+   "vi": "Ông, bà, mẹ, bố, cô, chú ăn bánh.",
+   "en": "Grandma, Grandpa, Mom, Dad, Auntie and Uncle eat the cake.",
+   "img": "7998-11.webp"
+  },
+  {
+   "vi": "Chị gái và Đom Đom cũng ăn bánh.",
+   "en": "Sister and Dom Dom eat the cake too.",
+   "img": "7998-12.webp"
+  }
+ ],
+ "credit": {
+  "title": "Chiếc bánh to",
+  "titleEn": "One Big Cake",
+  "author": "All Children Reading Cambodia",
+  "artist": "Meng Sokpheng",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "",
+  "pub": "The Asia Foundation",
+  "via": "StoryWeaver",
+  "year": "2019",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/chiec-banh-to/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng",
+  "suaEn": "pictures resized, blank pages removed"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "g8098",
+ "vi": "Tớ có thể làm được nhiều thứ!",
+ "en": "I Can Make Things!",
+ "seed": 2,
+ "ic": "✏️",
+ "pack": 1,
+ "cover": "8098-0.webp",
+ "pages": [
+  {
+   "vi": "Bây giờ tớ đã lớn rồi. Tớ có thể vẽ và làm được nhiều thứ.",
+   "en": "I am a big boy now. I can draw and I can make things.",
+   "img": "8098-1.webp"
+  },
+  {
+   "vi": "Tớ vẽ mẹ khi mẹ đang ngồi.",
+   "en": "I draw my mother, she sits still.",
+   "img": "8098-2.webp"
+  },
+  {
+   "vi": "Tớ vẽ em gái khi em ấy đang chạy lăng xăng.",
+   "en": "I draw my sister, she does not sit still.",
+   "img": "8098-3.webp"
+  },
+  {
+   "vi": "Tớ vẽ nhiều thứ.",
+   "en": "I draw many things.",
+   "img": "8098-4.webp"
+  },
+  {
+   "vi": "Nhưng tớ không được phép vẽ lên tường.",
+   "en": "But I am told not to draw on the wall.",
+   "img": "8098-5.webp"
+  },
+  {
+   "vi": "Tớ có thể làm được nhiều thứ.",
+   "en": "I can make things.",
+   "img": "8098-6.webp"
+  },
+  {
+   "vi": "Tớ vẽ một con mèo, nó tròn vo.",
+   "en": "I make a drawing of a cat, she is round.",
+   "img": "8098-7.webp"
+  },
+  {
+   "vi": "Tớ vẽ một con cá, nó nhỏ xíu.",
+   "en": "I make a fish. It is small.",
+   "img": "8098-8.webp"
+  },
+  {
+   "vi": "Tớ làm những chiếc thuyền giấy, chim và máy bay.",
+   "en": "I make paper boats, birds and planes.",
+   "img": "8098-9.webp"
+  },
+  {
+   "vi": "Tớ làm nhà và tàu hoả.",
+   "en": "I make houses and trains.",
+   "img": "8098-10.webp"
+  },
+  {
+   "vi": "Em gái tớ còn bé nên hay bày bừa! Tớ làm được nhiều thứ, còn em tớ thì chưa!",
+   "en": "My little sister makes a mess! I can make many things. But my sister cannot, not yet!",
+   "img": "8098-11.webp"
+  }
+ ],
+ "credit": {
+  "title": "Tớ có thể làm được nhiều thứ!",
+  "titleEn": "I Can Make Things!",
+  "author": "Mini Shrinivasan",
+  "artist": "Tanvee Nabar",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "",
+  "pub": "Pratham Books",
+  "via": "StoryWeaver",
+  "year": "2013",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/to-co-the-lam-duoc-nhieu-thu/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; viết lại nhẹ nhàng hơn ở ba trang",
+  "suaEn": "pictures resized, blank pages removed; gentler wording on two pages"
+ }
+}

@@ -1,0 +1,83 @@
+{
+ "id": "g8073",
+ "vi": "Những chú kiến bận rộn",
+ "en": "Busy Ants",
+ "seed": 3,
+ "ic": "🐜",
+ "pack": 2,
+ "cover": "8073-0.webp",
+ "pages": [
+  {
+   "vi": "Xin chào, mình đứng ở vị trí thứ tư trong hàng. Bạn có thấy mình không?",
+   "en": "Hello, I am the fourth one in the line. Can you see me?",
+   "img": "8073-1.webp"
+  },
+  {
+   "vi": "Trái, phải, trái, phải! Chúng mình đi nhẹ nhàng trong một hàng.",
+   "en": "Left, right, left, right. We walk silently in a line.",
+   "img": "8073-2.webp"
+  },
+  {
+   "vi": "Mình có một ý tưởng. Mình sẽ dùng bánh xe để đi nhanh hơn!",
+   "en": "I just got an idea. I am going to get a set of wheels to move faster!",
+   "img": "8073-3.webp"
+  },
+  {
+   "vi": "Chúng mình không ồn ào như các loài động vật khác. Chúng mình giao tiếp với nhau bằng mùi hương.",
+   "en": "We are not noisy like other animals. Ours is a language of smells.",
+   "img": "8073-4.webp"
+  },
+  {
+   "vi": "Có một loại mùi báo hiệu rằng: “Hãy theo mình, con đường này sẽ dẫn đến bữa ăn ngon.”",
+   "en": "One kind of smell says, “Follow me this way for a feast.”",
+   "img": "8073-5.webp"
+  },
+  {
+   "vi": "Một loại mùi khác báo hiệu rằng: “Nguy hiểm! Đừng tới đó.”",
+   "en": "Another smell says, “Danger! Do not go there.”",
+   "img": "8073-6.webp"
+  },
+  {
+   "vi": "Mình cũng giống các bạn, thích bánh và tất cả các loại đồ ngọt.",
+   "en": "I love cakes and all kinds of sweets, just like you.",
+   "img": "8073-7.webp"
+  },
+  {
+   "vi": "Bạn có thấy sức mạnh của mình khi làm việc không? Mình trông nhỏ bé nhưng rất khoẻ đấy!",
+   "en": "Want to see my muscles at work? I may look very tiny to you, but I am very strong.",
+   "img": "8073-8.webp"
+  },
+  {
+   "vi": "Cửa đóng cũng không thành vấn đề. Mình có thể chui qua khe nhỏ nhất để vào bên trong.",
+   "en": "Never mind if the door is shut. I can slip through the smallest crack.",
+   "img": "8073-9.webp"
+  },
+  {
+   "vi": "Bạn có tin không? Hàng trăm bạn kiến chúng mình sống với nhau thật vui vẻ.",
+   "en": "Believe it or not, hundreds of us live happily in a colony.",
+   "img": "8073-10.webp"
+  },
+  {
+   "vi": "Con kiến thì nhỏ, con voi thì to. Ai làm việc chăm chỉ thì được khen là chăm như kiến.",
+   "en": "An ant is small, an elephant is big. We say “as busy as an ant” about someone who works very hard.",
+   "img": "8073-11.webp"
+  }
+ ],
+ "credit": {
+  "title": "Những chú kiến bận rộn",
+  "titleEn": "Busy Ants",
+  "author": "Kanchan Bannerjee",
+  "artist": "Deepa Balsavar",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "",
+  "pub": "Pratham Books",
+  "via": "StoryWeaver",
+  "year": "2015",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/nhung-chu-kien-ban-ron/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa vài câu, rút gọn trang học từ ở cuối",
+  "suaEn": "pictures resized, blank pages removed; the word-list page shortened to two sentences"
+ }
+}

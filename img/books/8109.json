@@ -1,0 +1,88 @@
+{
+ "id": "g8109",
+ "vi": "Tiếng của ai đây nhỉ?",
+ "en": "Whose Voice is This?",
+ "seed": 1,
+ "ic": "🎵",
+ "pack": 1,
+ "cover": "8109-0.webp",
+ "pages": [
+  {
+   "vi": "Chiếp, chiếp, chiếp! Tiếng của ai đây nhỉ?",
+   "en": "Cheep, Cheep, Cheep. Whose voice is this?",
+   "img": "8109-1.webp"
+  },
+  {
+   "vi": "Đây là tiếng của gà.",
+   "en": "This is the chicken’s voice.",
+   "img": "8109-2.webp"
+  },
+  {
+   "vi": "Quạc, quạc, quạc! Còn đây là tiếng của ai?",
+   "en": "Quack, Quack, Quack. Whose voice is this?",
+   "img": "8109-3.webp"
+  },
+  {
+   "vi": "Đây là tiếng của vịt đấy!",
+   "en": "This is the duck’s voice.",
+   "img": "8109-4.webp"
+  },
+  {
+   "vi": "Ò… ò… ò…! Tiếng của ai đây nhỉ?",
+   "en": "Moo, Moo, Moo. Whose voice is this?",
+   "img": "8109-5.webp"
+  },
+  {
+   "vi": "Đây là tiếng của bò.",
+   "en": "This is the cow’s voice.",
+   "img": "8109-6.webp"
+  },
+  {
+   "vi": "Hí… hí… hí…! Tiếng của ai đây nhỉ?",
+   "en": "Neigh, Neigh, Neigh. Whose voice is this?",
+   "img": "8109-7.webp"
+  },
+  {
+   "vi": "Đây là tiếng của ngựa đấy!",
+   "en": "This is the horse’s voice.",
+   "img": "8109-8.webp"
+  },
+  {
+   "vi": "Tắc kè… tắc kè… tắc kè! Còn đây là tiếng của ai?",
+   "en": "Chuk, Chuk, Chuk. Whose voice is this?",
+   "img": "8109-9.webp"
+  },
+  {
+   "vi": "Đây là tiếng của tắc kè.",
+   "en": "This is the gecko’s voice.",
+   "img": "8109-10.webp"
+  },
+  {
+   "vi": "Thế còn tiếng của dê thì sao? Be… be… be…!",
+   "en": "How about the goat’s voice? Maa, Maa, Maa.",
+   "img": "8109-11.webp"
+  },
+  {
+   "vi": "Tiếng của các bạn ấy thật đáng yêu!",
+   "en": "Their voices are beautiful.",
+   "img": "8109-12.webp"
+  }
+ ],
+ "credit": {
+  "title": "Tiếng của ai đây nhỉ?",
+  "titleEn": "Whose Voice is This?",
+  "author": "All Children Reading Cambodia",
+  "artist": "Hin Kimyean",
+  "trans": "Bùi Thị Diển",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "",
+  "pub": "The Asia Foundation",
+  "via": "StoryWeaver",
+  "year": "2018",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/tieng-cua-ai-day-nhi/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; đổi “cừu” thành “dê” cho khớp tranh, sửa tiếng bò và dấu câu",
+  "suaEn": "pictures resized, blank pages removed; “sheep” changed to “goat” to match the picture; punctuation fixed"
+ }
+}

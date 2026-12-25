@@ -1,0 +1,83 @@
+{
+ "id": "g8055",
+ "vi": "Mặt Trời đi bơi",
+ "en": "The Sun Takes a Bath",
+ "seed": 3,
+ "ic": "🌞",
+ "pack": 2,
+ "cover": "8055-0.webp",
+ "pages": [
+  {
+   "vi": "Trên bầu trời cao, mặt trời cô đơn và buồn bã.",
+   "en": "In the clear sky, the sun is sad and alone.",
+   "img": "8055-1.webp"
+  },
+  {
+   "vi": "Cậu nhìn xuống và thấy đàn cá đang bơi tung tăng trong làn nước.",
+   "en": "He looks down and sees fish swimming happily in the water.",
+   "img": "8055-2.webp"
+  },
+  {
+   "vi": "Vì muốn được chơi cùng nên mặt trời ngỏ lời: “Các cậu chơi vui quá! Cho tớ chơi cùng với nhé?”",
+   "en": "Wanting to join them, he tells the fish, “How happy you all look! May I play with you?”",
+   "img": "8055-3.webp"
+  },
+  {
+   "vi": "Mặt trời tiến lại gần, đàn cá liền kêu lên: “Làm ơn đừng lại gần. Người cậu nóng quá!”",
+   "en": "As he comes closer, the fish shout, “Don’t come closer, please. It’s too hot for us!”",
+   "img": "8055-4.webp"
+  },
+  {
+   "vi": "Mặt trời đáp lại: “Tớ sẽ lấy vải che bớt lại.”",
+   "en": "“I will cover myself with a cloth,” says the sun.",
+   "img": "8055-5.webp"
+  },
+  {
+   "vi": "Nhưng rồi tấm vải bị bắt lửa.",
+   "en": "But, the cloth catches fire!",
+   "img": "8055-6.webp"
+  },
+  {
+   "vi": "“Hu hu!”, mặt trời bắt đầu khóc. Một con chim bay qua liền hỏi: “Vì sao cậu khóc?”",
+   "en": "“Boohoo!” the sun begins to cry. A bird flying past asks, “Why are you crying?”",
+   "img": "8055-7.webp"
+  },
+  {
+   "vi": "“Tớ muốn chơi cùng các bạn cá. Nhưng tớ nóng quá. Nếu tớ đến gần, tớ sẽ làm các bạn ấy bỏng mất!”",
+   "en": "“I want to play with the fish. But, I am too hot and will burn them if I get too close.”",
+   "img": "8055-8.webp"
+  },
+  {
+   "vi": "Chim đáp lại: “Cậu có thể chơi vào buổi tối khi trời mát. Các bạn cá sẽ không bị bỏng đâu.”",
+   "en": "“Go in the evening when it is cool. They will not get burnt then,” says the bird.",
+   "img": "8055-9.webp"
+  },
+  {
+   "vi": "Tối đó, mặt trời đáp xuống dòng sông. “Ùm! Cuối cùng tớ cũng có thể bơi cùng các bạn cá!”",
+   "en": "That evening, the sun comes down to the river. Splash! “I can finally swim with the fish!”",
+   "img": "8055-10.webp"
+  },
+  {
+   "vi": "Các bạn cá thích thú: “Bây giờ người cậu không còn quá nóng nữa rồi!” Từ đó, mặt trời không còn buồn bã và cô đơn nữa. Mặt trời nói: “Chúng mình hãy cùng nhau chơi mỗi tối nhé!”",
+   "en": "“Now it’s not too hot for us”, say the fish happily. The sun, not sad and lonely anymore, says, “Let's play together every evening!”",
+   "img": "8055-11.webp"
+  }
+ ],
+ "credit": {
+  "title": "Mặt Trời đi bơi",
+  "titleEn": "The Sun Takes a Bath",
+  "author": "Na Khamheuang",
+  "artist": "Nivong Sengsakoun",
+  "trans": "",
+  "by": "",
+  "enTrans": "Stephanie Wei",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2016",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/mat-troi-di-boi-2/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; sửa lỗi gõ, đưa lời thoại vào ngoặc kép",
+  "suaEn": "pictures resized, blank pages removed; punctuation fixed"
+ }
+}

@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Bé Học Vui">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffd54f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#1b1a31" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<title>Bé Học Vui</title>
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/report.css">
+<link rel="stylesheet" href="css/mini.css">
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+
+<div id="home" class="screen">
+  <div class="bar">
+    <button class="iconbtn sm" id="parentBtn" title="Bố mẹ" aria-label="Bố mẹ">👨‍👩‍👧</button>
+    <button class="iconbtn sm langbtn hb-x" id="langBtn">🇻🇳 VI</button>
+    <button class="iconbtn sm" id="bgmBtn" aria-label="Nhạc">🔇</button>
+    <button class="iconbtn sm hb-x" id="a2hsBtn" title="Đưa app ra màn hình chính" hidden>📲</button>
+    <button class="pbtn kidbtn" id="kidBtn" aria-label="Đổi bé">🧒</button>
+    <button class="pbtn hb-x" id="levelBtn" aria-label="Lớp của bé">🎓</button>
+    <h1 id="homeTitle">🌈 Bé Học Vui</h1>
+    <div class="starbox">⭐ <span class="stars">0</span></div>
+  </div>
+  <div class="notice" id="voiceNotice" hidden></div>
+  <div class="tiles" id="tiles"></div>
+</div>
+
+<div id="game" class="screen" hidden>
+  <div class="bar"><button class="homebtn" id="back" aria-label="Về màn chính">🏠</button><h1 id="gameTitle"></h1><div class="starbox">⭐ <span class="stars">0</span></div></div>
+  <div id="stage" class="stage"></div>
+</div>
+
+<div id="parent" class="screen" hidden>
+  <div class="bar"><button class="homebtn" id="pback" aria-label="Về màn chính">🏠</button><h1>👨‍👩‍👧</h1><div class="starbox">⭐ <span class="stars">0</span></div></div>
+  <div class="pscroll" id="pscroll"></div>
+</div>
+
+<div id="mascot" hidden><div class="bubble"></div><button class="mbody" aria-label="Bạn Gấu">🐻</button></div>
+
+<div id="start" class="pop">
+  <button class="bigplay" id="play" aria-label="Bắt đầu">▶</button>
+  <div class="starttitle">Bé Học Vui</div>
+</div>
+<div id="sayStatus" role="status" aria-live="polite" class="sronly"></div>
+<div id="fx"></div>
+
+<script src="js/core.js"></script>
+<script src="js/formats.js"></script>
+<script src="js/telemetry.js"></script>
+<script src="js/freezelog.js"></script>
+<script src="js/season.js"></script>
+<script src="js/aivoice.js"></script>
+<script src="js/easy.js"></script>
+<script src="js/aid.js"></script>
+<script src="js/bedtime.js"></script>
+<script src="js/data.js"></script>
+<script src="js/basic.js"></script>
+<script src="js/shapes.js"></script>
+<script src="js/flags.js"></script>
+<script src="js/woodcut-core.js"></script>
+<script src="js/woodpuz.js"></script>
+<script src="js/puz-more.js"></script>
+<script src="js/puz-own.js"></script>
+<script src="js/memory.js"></script>
+<script src="js/compare.js"></script>
+<script src="js/sort.js"></script>
+<script src="js/strokes.js"></script>
+<script src="js/trace.js"></script>
+<script src="js/music.js"></script>
+<script src="js/songs.js"></script>
+<script src="js/songs-vn.js"></script>
+<script src="js/songs-world.js"></script>
+<script src="js/songs-kids2.js"></script>
+<script src="js/song-compose.js"></script>
+<script src="js/artbook.js"></script>
+<script src="js/art-talk.js"></script>
+<script src="js/paint-mix.js"></script>
+<script src="js/art-look.js"></script>
+<script src="js/paint.js"></script>
+<script src="js/pics.js"></script>
+<script src="js/pics-dino.js"></script>
+<script src="js/pics-sea-animal.js"></script>
+<script src="js/pics-vehicle-toy.js"></script>
+<script src="js/pics-food-nature.js"></script>
+<script src="js/pics-fest-princess.js"></script>
+<script src="js/pics-pr-figures.js"></script>
+<script src="js/pics-pr-portrait.js"></script>
+<script src="js/pics-castle.js"></script>
+<script src="js/pics-pr-dress.js"></script>
+<script src="js/pics-pr-jewel.js"></script>
+<script src="js/pics-pr-shoes.js"></script>
+<script src="js/pics-pr-beauty.js"></script>
+<script src="js/pics-fe-xmas-halloween.js"></script>
+<script src="js/pics-fe-tet-mid.js"></script>
+<script src="js/pics-fe-bday.js"></script>
+<script src="js/pics-half.js"></script>
+<script src="js/pics-remap.js"></script>
+<script src="js/numpaint.js"></script>
+<script src="js/studio-items.js"></script>
+<script src="js/studio-3d-list.js"></script>
+<script src="js/studio-3d.js"></script>
+<script src="js/studio-chars.js"></script>
+<script src="js/studio-animals.js"></script>
+<script src="js/studio-face-calc.js"></script>
+<script src="js/studio-fx.js"></script>
+<script src="js/studio-drawn.js"></script>
+<script src="js/studio-shape.js"></script>
+<script src="js/studio-mask.js"></script>
+<script src="js/studio-bg.js"></script>
+<script src="js/studio.js"></script>
+<script src="js/studio-art.js"></script>
+<script src="js/studio-cards.js"></script>
+<script src="js/studio-plan.js"></script>
+<script src="js/studio-dance.js"></script>
+<script src="js/studio-challenge.js"></script>
+<script src="js/studio-shelf.js"></script>
+<script src="js/studio-segs.js"></script>
+<script src="js/studio-talk.js"></script>
+<script src="js/studio-stickers.js"></script>
+<script src="js/studio-mesh-data.js"></script>
+<script src="js/studio-mesh.js"></script>
+<script src="js/studio-duet.js"></script>
+<script src="js/studio-crew.js"></script>
+<script src="js/studio-voice.js"></script>
+<script src="js/stickers.js"></script>
+<script src="js/reward.js"></script>
+<script src="js/quest.js"></script>
+<script src="js/review.js"></script>
+<script src="js/vi-seq.js"></script>
+<script src="js/storytell.js"></script>
+<script src="js/stories.js"></script>
+<script src="js/stories-vn.js"></script>
+<script src="js/stories-world.js"></script>
+<script src="js/stories-vn2.js"></script>
+<script src="js/stories-princess.js"></script>
+<script src="js/stories-world2.js"></script>
+<script src="js/stories-quiz.js"></script>
+<script src="js/stories-why.js"></script>
+<script src="js/stories-fun.js"></script>
+<script src="js/stories-en.js"></script>
+<script src="js/grade.js"></script>
+<script src="js/barmodel.js"></script>
+<script src="js/barbuild.js"></script>
+<script src="js/math.js"></script>
+<script src="js/math-mn.js"></script>
+<script src="js/frac-line.js"></script>
+<script src="js/dec-line.js"></script>
+<script src="js/wordbank.js"></script>
+<script src="js/viet.js"></script>
+<script src="js/vi-listen.js"></script>
+<script src="js/vi-dict.js"></script>
+<script src="js/vi-join.js"></script>
+<script src="js/viet-clue.js"></script>
+<script src="js/english-ipa-us.js"></script>
+<script src="js/english.js"></script>
+<script src="js/english-world.js"></script>
+<script src="js/en-figures.js"></script>
+<script src="js/english-scene.js"></script>
+<script src="js/en-probe.js"></script>
+<script src="js/vn-facts.js"></script>
+<script src="js/science.js"></script>
+<script src="js/logic-puzzles.js"></script>
+<script src="js/tet.js"></script>
+<script src="js/parent.js"></script>
+<script src="js/net-safe.js"></script>
+<script src="js/lifeskills.js"></script>
+<script src="js/home-safe.js"></script>
+<script src="js/clockmoney.js"></script>
+<script src="js/profiles.js"></script>
+<script src="js/mini.js"></script>
+<script src="js/modes.js"></script>
+<script src="js/cook.js"></script>
+<script src="js/cooklab.js"></script>
+<script src="js/street.js"></script>
+<script src="js/lab.js"></script>
+<script src="js/water.js"></script>
+<script src="js/measure.js"></script>
+<script src="js/lab2.js"></script>
+<script src="js/lab3.js"></script>
+<script src="js/clean-art.js"></script>
+<script src="js/clean.js"></script>
+<script src="js/dance.js"></script>
+<script src="js/design.js"></script>
+<script src="js/fetch.js"></script>
+<script src="js/stack.js"></script>
+<script src="js/hide.js"></script>
+<script src="js/garden.js"></script>
+<script src="js/treasure.js"></script>
+<script src="js/swap.js"></script>
+<script src="js/race.js"></script>
+<script src="js/rescue.js"></script>
+<script src="js/clinic.js"></script>
+<script src="js/post.js"></script>
+<script src="js/pizza.js"></script>
+<script src="js/balance.js"></script>
+<script src="js/train.js"></script>
+<script src="js/float.js"></script>
+<script src="js/band.js"></script>
+<script src="js/tiles.js"></script>
+<script src="js/village.js"></script>
+<script src="js/aquarium.js"></script>
+<script src="js/magic.js"></script>
+<script src="js/robot.js"></script>
+<script src="js/lantern.js"></script>
+<script src="js/keepplay.js"></script>
+<script src="js/pipes.js"></script>
+<script src="js/shadow.js"></script>
+<script src="js/numline.js"></script>
+<script src="js/nonogram.js"></script>
+<script src="js/fence.js"></script>
+<script src="js/boardgame.js"></script>
+<script src="js/oanquan.js"></script>
+<script src="js/linegame.js"></script>
+<script src="js/ganh.js"></script>
+<script src="js/mixup.js"></script>
+<script src="js/mirror.js"></script>
+<script src="js/papercut.js"></script>
+<script src="js/sees.js"></script>
+<script src="js/code.js"></script>
+<script src="js/typing.js"></script>
+<script src="js/tech.js"></script>
+<script src="js/move.js"></script>
+<script src="js/jobs.js"></script>
+<script src="js/jars.js"></script>
+<script src="js/deeds.js"></script>
+<script src="js/write-bank.js"></script>
+<script src="js/write-hand.js"></script>
+<script src="js/write.js"></script>
+<script src="js/creek.js"></script>
+<script src="js/circuit.js"></script>
+<script src="js/wordday.js"></script>
+<script src="js/jar.js"></script>
+<script src="js/facts.js"></script>
+<script src="js/market.js"></script>
+<script src="js/vi-vocab.js"></script>
+<script src="js/wordtree.js"></script>
+<script src="js/kitchen.js"></script>
+<script src="js/angle.js"></script>
+<script src="js/cubes.js"></script>
+<script src="js/body.js"></script>
+<script src="js/nature.js"></script>
+<script src="js/sky.js"></script>
+<script src="js/notebook.js"></script>
+<script src="js/chart.js"></script>
+<script src="js/chance.js"></script>
+<script src="js/guess.js"></script>
+<script src="js/together.js"></script>
+<script src="js/dressup.js"></script>
+<script src="js/reflex.js"></script>
+<script src="js/claw.js"></script>
+<script src="js/cowpull.js"></script>
+<script src="js/fishpop.js"></script>
+<script src="js/mermaid.js"></script>
+<script src="js/logic-core.js"></script>
+<script src="js/logic.js"></script>
+<script src="js/princess.js"></script>
+<script src="js/rhyme.js"></script>
+<script src="js/corner.js"></script>
+<script src="js/home-room.js"></script>
+<script src="js/room-photo.js"></script>
+<script src="js/room-life.js"></script>
+<script src="js/jokes.js"></script>
+<script src="js/rest.js"></script>
+<script src="js/talk.js"></script>
+<script src="js/coplay.js"></script>
+<script src="js/kidrec.js"></script>
+<script src="js/retell.js"></script>
+<script src="js/storyask.js"></script>
+<script src="js/books-list.js"></script>
+<script src="js/books.js"></script>
+<script src="js/readself.js"></script>
+<script src="js/vi-books.js"></script>
+<script src="js/vi-reread.js"></script>
+<script src="js/storybi.js"></script>
+<script src="js/cando.js"></script>
+<script src="js/chapter.js"></script>
+<script src="js/metrics.js"></script>
+<script src="js/home.js"></script>
+<script src="js/map.js"></script>
+<script src="js/map-world.js"></script>
+<script src="js/path.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,98 @@
+{
+ "id": "g8019",
+ "vi": "Gà mẹ bận rộn",
+ "en": "Busy Mother Hen",
+ "seed": 4,
+ "ic": "🐔",
+ "pack": 2,
+ "cover": "8019-0.webp",
+ "pages": [
+  {
+   "vi": "Gà mẹ đang ấp trứng. Gà mẹ kiên nhẫn chờ đợi những quả trứng nở ra.",
+   "en": "Mother Hen sits on her eggs. She waits and waits for her eggs to hatch.",
+   "img": "8019-1.webp"
+  },
+  {
+   "vi": "Cừu mẹ ghé qua và hỏi: “Chị có đi chợ với tôi không?” “Tôi bận ấp trứng rồi!”, gà mẹ đáp.",
+   "en": "Mother Sheep passes by. “Will you go to the fair with me?” she asks Mother Hen. “I'm busy with my eggs,” Mother Hen answers.",
+   "img": "8019-2.webp"
+  },
+  {
+   "vi": "Một, hai, ba, bốn, năm, sáu. Sáu quả trứng tròn!",
+   "en": "One, two, three, four, five, six. Six round eggs!",
+   "img": "8019-3.webp"
+  },
+  {
+   "vi": "Heo mẹ ghé qua và hỏi: “Chị có đi chợ với tôi không?” “Tôi bận ấp trứng rồi!”, gà mẹ đáp.",
+   "en": "Mother Pig passes by. “Will you go to the fair with me?” she asks. “I'm busy with my eggs,” answers Mother Hen.",
+   "img": "8019-4.webp"
+  },
+  {
+   "vi": "Một, hai, ba, bốn, năm, sáu. Sáu quả trứng tròn!",
+   "en": "One, two, three, four, five, six. Six round eggs!",
+   "img": "8019-5.webp"
+  },
+  {
+   "vi": "Bò mẹ ghé qua và hỏi: “Chị có đi chợ với tôi không?”",
+   "en": "Mother Cow passes by. “Will you go to the fair with me?” she asks Mother Hen.",
+   "img": "8019-6.webp"
+  },
+  {
+   "vi": "“Tôi bận ấp trứng rồi!”, gà mẹ trả lời.",
+   "en": "“I'm busy with my eggs,” answers Mother Hen.",
+   "img": "8019-7.webp"
+  },
+  {
+   "vi": "Cứ thế, gà mẹ tiếp tục chờ đợi. “Bao giờ mình mới được nhìn thấy các con đây?”, gà mẹ tự hỏi.",
+   "en": "Mother Hen waits and waits. “When will I see my chicks?” she wonders.",
+   "img": "8019-8.webp"
+  },
+  {
+   "vi": "Bỗng gà mẹ cảm thấy có điều gì đó rất khác. Chuyện gì xảy ra vậy nhỉ?",
+   "en": "Mother Hen feels something. What's happening?",
+   "img": "8019-9.webp"
+  },
+  {
+   "vi": "Một, hai, ba, bốn, năm, sáu. Rắc! Rắc! Rắc! Rắc! Rắc! Rắc!",
+   "en": "One, two, three, four, five, six. Crack! Crack! Crack! Crack! Crack! Crack!",
+   "img": "8019-10.webp"
+  },
+  {
+   "vi": "Sáu chú gà con đã nở.",
+   "en": "Six chicks have hatched.",
+   "img": "8019-11.webp"
+  },
+  {
+   "vi": "Gà mẹ vô cùng hạnh phúc với đàn con đáng yêu.",
+   "en": "Mother Hen is happy with her lovely chicks.",
+   "img": "8019-12.webp"
+  },
+  {
+   "vi": "Rồi gà mẹ chợt nhớ ra. Hôm nay có chợ phiên! Cừu mẹ, heo mẹ và bò mẹ đều tới đó rồi. Giờ gà mẹ cũng sẵn sàng. Thế là gà mẹ dắt đàn con cùng đi chợ phiên. Một, hai, ba, bốn, năm, sáu.",
+   "en": "Then she remembers. There is a fair today! Mother Sheep, Mother Pig and Mother Cow have already left. Mother Hen is ready now. She will take her chicks to the fair. One, two, three, four, five, six!",
+   "img": "8019-13.webp"
+  },
+  {
+   "vi": "Ở chợ, gà mẹ cùng sáu chú gà con chơi với nhau thật vui. Quả là không uổng công gà mẹ đã kiên nhẫn chờ đợi!",
+   "en": "Mother Hen and her six chicks have a fantastic time at the fair. What fun! Her chicks were worth the wait.",
+   "img": "8019-14.webp"
+  }
+ ],
+ "credit": {
+  "title": "Gà mẹ bận rộn",
+  "titleEn": "Busy Mother Hen",
+  "author": "Phuangthana Phetsavong",
+  "artist": "Aphisith Souphavongtay",
+  "trans": "",
+  "by": "UNICEF Việt Nam và Viện Khoa học Giáo dục Việt Nam",
+  "enTrans": "Alisha Berger",
+  "pub": "Room to Read",
+  "via": "StoryWeaver",
+  "year": "2015",
+  "license": "CC BY 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "url": "https://content.digitallibrary.io/vi/book/ga-me-ban-ron/",
+  "sua": "đổi cỡ ảnh, bỏ trang trắng; đổi “dê” thành “cừu” cho khớp tranh, đưa lời thoại vào ngoặc kép",
+  "suaEn": "pictures resized, blank pages removed; “goat” changed to “sheep” to match the picture"
+ }
+}
